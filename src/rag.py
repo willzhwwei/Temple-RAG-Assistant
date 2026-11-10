@@ -1,4 +1,5 @@
 import json
+import re
 import sys
 import warnings
 from pathlib import Path
@@ -150,6 +151,30 @@ def retrieve_documents(question, student_context, n_results):
 # 3. RAG function
 # ---------------------------------------------------------
 
+def get_source_url(source_path):
+    """Read a retrieved document's original URL from its scraped TXT header."""
+    if not isinstance(source_path, str) or not source_path.strip():
+        return None
+
+    data_dir = (PROJECT_ROOT / "scraped_data").resolve()
+    path = (PROJECT_ROOT / source_path).resolve()
+    # Never read arbitrary paths outside the project scraped-data directory.
+    if not path.is_relative_to(data_dir) or path.suffix.lower() != ".txt":
+        return None
+
+    try:
+        with path.open("r", encoding="utf-8") as file:
+            for _ in range(10):
+                line = file.readline()
+                if not line:
+                    break
+                url = re.sub(r"^Source(?: PDF)?:\s*", "", line.strip(), flags=re.I)
+                if url.startswith(("https://", "http://")):
+                    return url
+    except (OSError, UnicodeError):
+        pass
+    return None
+
 def ask_rag(question, n_results=5, debug=False, *, student_id=None):
     """
     Answer a campus question using an optional student profile.
@@ -197,6 +222,7 @@ def ask_rag(question, n_results=5, debug=False, *, student_id=None):
     input_data = json.dumps(
         {
             "student_profile": student_context,
+            "missing_profile_fields": sorted(PROFILE_FIELDS - student_context.keys()),
             "retrieved_context": context,
             "user_question": question,
         },
@@ -231,6 +257,11 @@ Rules:
    student details.
 5. If a necessary student detail is missing or ambiguous, ask one concise
    clarification question; do not ask again for details already provided.
+   Missing profile fields are unknown, not evidence that university data
+   is unavailable. For a personal plan/rate lookup, resolve the needed
+   selection BEFORE choosing a retrieved row. Never select the first or
+   cheapest plan just because the saved plan is missing. Ask only for
+   details needed for this question, not every missing profile field.
    For a broad question, list the relevant supported options without
    choosing for the student.
 6. Answer from matching evidence when present. If the requested university
@@ -240,10 +271,25 @@ Rules:
 7. Keep distinct facts separate: notification dates are not payment due
    dates, regular deadlines are not payment-plan deadlines, and parking
    capacity is not current availability.
-8. Answer only what the user asked, briefly and in English. Omit related
-   extras. Add no warnings, disclaimers, caveats, or recommendations unless
-   explicitly supported by retrieved_context and needed to answer the question.
-9. You cannot modify student records; never claim to have updated them.
+8. Answer the user's question directly in 1-3 short English sentences.
+   Include only facts needed to answer the question. Preserve important
+   prices, units, dates, and conditions necessary to interpret that answer.
+   Do not append eligibility, enrollment, or subsidy commentary to a rate
+   lookup unless asked or necessary to qualify the quoted rate.
+   Do not output JSON, section headings, source markers, file paths,
+   student_profile, retrieved_context, or copied input data.
+   Do not repeat the question or add introductory phrases.
+   Do not include confidence scores or source URLs in the answer;
+   the application displays those separately.
+9. Retrieval relevance is not proof of applicability. Before presenting
+   a rate as the student's rate, verify the evidence explicitly connects
+   it to the requested level, program, coverage and other required criteria.
+   A school/program name alone does not establish student level. Never infer
+   residency from campus or visa status. If the student's selection is
+   unknown, ask a short clarification; if the selection is known but the
+   evidence does not establish applicability, say you could not verify the
+   applicable rate from the retrieved data. Do not present unrelated rates.
+10. You cannot modify student records; never claim to have updated them.
 
 Input data:
 
@@ -257,10 +303,9 @@ Answer:
     sources = []
 
     for metadata in metadatas:
-        source = metadata.get("source", "N/A")
-
-        if source not in sources:
-            sources.append(source)
+        url = get_source_url(metadata.get("source"))
+        if url and url not in sources:
+            sources.append(url)
 
     return answer, sources, documents
 
@@ -336,15 +381,16 @@ def interactive_rag(debug=False, student_id=None):
         print(answer)
 
         confidence = evaluate_confidence(
-        question,
-        answer,
-        documents,
+            question,
+            answer,
+            documents,
+            student_profile=get_student_context(active_student_id),
         )
 
         print()
         print(format_confidence(confidence))
 
-        print("\nRetrieved sources (not verified citations):")
+        print("\nRetrieved source URLs (not verified citations):")
 
         for source in sources:
             print("-", source)

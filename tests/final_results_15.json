@@ -1,0 +1,820 @@
+{
+  "evaluated_at_utc": "2026-11-02T22:21:26.172840+00:00",
+  "model": "llama3.2:3b",
+  "note": "Automated output is NOT a human-verified correctness score.",
+  "results": [
+    {
+      "category": "Parking",
+      "question": "What is the overnight parking rate for Main Campus?",
+      "student_id": null,
+      "answer": "Overnight Parking: $426",
+      "sources": [
+        "https://campusoperations.temple.edu/parking-services/parking-rates/student-parking-rates",
+        "https://campusoperations.temple.edu/parking-services/parking-rates/faculty-staff-parking-rates",
+        "https://campusoperations.temple.edu/parking-services/parking-rates/visitor-parking-rates"
+      ],
+      "retrieved_documents": [
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: Overnight Parking\nPrice: $426 per semester\nAvailable Locations:\n- Bell Garage\n- Liacouras Garage\n- Montgomery Garage\n- Temple Towers Lot\n- Tyler Lot",
+        "[Topic: Parking | Document: Faculty Staff Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: Flex Parking\nPrice: $13 per entry\nAvailable Locations:\n- 15th Street Lot\n- Liacouras Garage\n- Montgomery Garage\n- Norris Street Lot\nValid Hours: Monday-Friday, 7:00 AM-10:45 PM\nOvernight Parking: Not permitted\nPayment Method: Temple ID or Mobile OWLcard\nParking Account: Funds must be added before use\nInsufficient Funds: Regular hourly or daily rate may apply\nRenewal: Annually in July",
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: Flex Parking\nPrice: $13 per entry\nAvailable Locations:\n- 15th Street Lot\n- Liacouras Garage\n- Montgomery Garage\n- Norris Street Lot\nValid Hours: Monday-Friday, 7:00 AM-10:45 PM\nOvernight Parking: Not permitted\nPayment Method: Temple ID or Mobile OWLcard\nParking Account: Funds must be added before use\nInsufficient Funds: Regular hourly or daily rate may apply\nRenewal: July and January",
+        "[Topic: Parking | Document: Visitor Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: Half-Hour Parking\nPrice: $3.00 per half hour\nAvailable Locations:\n- Cecil B. Moore Lot",
+        "[Topic: Parking | Document: Visitor Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Facility: Tuttleman Lot\nHourly Rate: $7.00 per hour\nParking Facility: Cecil B. Moore Lot\nAll-Day Rate: $22\nEvent Parking Rate: $27 per entry"
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): The overnight parking rate for Main Campus is $426. — Evidence in chunk 1 explicitly states for Main Campus, Overnight Parking, the price is $426 per semester."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "The overnight parking rate for Main Campus is $426.",
+            "answer_quote": "Overnight Parking: $426",
+            "label": "SUPPORTED",
+            "evidence_quote": "[Retrieved chunk 1]\n[Topic: Parking | Document: Student Parking Rates Structured]",
+            "reason": "Evidence in chunk 1 explicitly states for Main Campus, Overnight Parking, the price is $426 per semester.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Tuition",
+      "question": "What is the graduate tuition rate at Temple University?",
+      "student_id": null,
+      "answer": "Tuition Rate:\nGraduate: $1,272",
+      "sources": [
+        "https://bursar.temple.edu/tuition-fees/tuition-fee-assessment/other-student-account-fees",
+        "https://bursar.temple.edu/sites/bursar/files/Tuition_Rates.pdf",
+        "https://bursar.temple.edu/tuition-fees/tuition-fee-assessment",
+        "https://sfs.temple.edu/tuition-billing"
+      ],
+      "retrieved_documents": [
+        "[Topic: Tuition&Payment | Document: Other Student Account Fees]\n\nSource:\nhttps://bursar.temple.edu/tuition-fees/tuition-fee-assessment/other-student-account-fees\n\nOther Student Account Fees\n\nMatriculation Fee:\n\nAll students are assessed a one-time non-refundable matriculation fee in their first semester registered after admission to Temple University as a degree-seeking student. This fee includes the student orientation program. Undergraduate students are charged $242.00 and graduate students are charged $85.00. Professional students should check with their respective college as the rates vary per school/college.\n\nCourse Fees:",
+        "[Topic: Tuition&Payment | Document: Tuition Rates Pdf]\n\nDoctor of Pharmacy $ 41,230 $ 44,230 $ 1121 $ 1,279\n\nGraduate (including M.S. in Regulatory Affairs/Quality Assurance) N/A N/A $ 1,272 $ 1,581\n\nGraduate (Drug Discovery, Drug Delivery, and Pharmacokinetics) N/A N/A $ 830 $ 1,100\n\nSchool of Podiatric Medicine\n\nD.P.M. Program $ 50,360 $ 52,622 N/A N/A\n\nFull-time   Part-time\n\nNotes:\n\ni) All students are assessed the University Services Fee each academic semester, based on registered credit hours. The fee schedule is available on the last page of\n\nthis document.\n\nii) See last page of this document for disclaimer and information on Temple University’s refund policy.\n\nAcademic Year 2026-2027",
+        "[Topic: Tuition&Payment | Document: Tuition Rates Pdf]\n\n4 Part-time rate is assessed to students who register for less than 12 credit hours per academic semester. Each credit hour registered is assessed at the part-time rate.\n\n5 In FY2026, School of Pharmacy launched the Bachelor of Science in Pharmaceutical Sciences. This rate applies to that program only. Other School of Pharmacy rates can be found under the\n\nsection for Professional Programs.\n\nMedia and Communication 1,309$ 1,755$\n\nMedia and Communication - Online Programs 1,000$ 1,000$\n\nSee last page of this document for disclaimer and information on Temple University’s refund policy.",
+        "[Topic: Tuition&Payment | Document: Tuition Fee Assessment]\n\nAll Temple students are placed into one of the university’s schools or colleges, based on their major or program.  This is the student’s home school or college and is used to determine the tuition rate. The college of the courses is not a factor in how students are assessed.\n\nIn some cases, there are unique tuition rates for specialized programs/majors.\n\nStudent Level\n\nA student’s level is defined as undergraduate, graduate, or professional (medical, pharmacy, podiatry, dental or law). The level of the courses is not a factor in how students are assessed.\n\nResidency\n\nTuition assessment by residency is explained at\n\nResidency Information\n\n.",
+        "[Topic: Tuition&Payment | Document: Tuition Billing Overview]\n\nTemple University’s annual tuition rates vary by school/college/program, residency, student level, and enrollment. To calculate the estimated total tuition amount for your 4-year undergraduate degree, multiply your current annual tuition and fees by 4, while incorporating a 3% increase each year. Please note that this number is not exact and cannot be guaranteed; it is based on typical approximate tuition increases. Temple’s\n\ntuition calculator\n\nprovides specific tuition rates for individual students."
+      ],
+      "confidence": {
+        "level": "LOW",
+        "reasons": [
+          "Claim 1 (INSUFFICIENT): The graduate tuition rate at Temple University is $1,272. — The evidence states that graduate tuition rates vary by school/college and program (e.g., Pharmacy, Podiatric Medicine, Media and Communication), with specific rates like $1,272 listed only for the Graduate (including M.S. in Regulatory Affairs/Quality Assurance) program within the School of Pharmacy. The answer presents this as a general rate for all graduate students without qualifying it by school or program, which contradicts the evidence that rates vary and cannot be generalized."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "INSUFFICIENT",
+        "claims": [
+          {
+            "claim": "The graduate tuition rate at Temple University is $1,272.",
+            "answer_quote": "Graduate: $1,272",
+            "label": "INSUFFICIENT",
+            "evidence_quote": "",
+            "reason": "The evidence states that graduate tuition rates vary by school/college and program (e.g., Pharmacy, Podiatric Medicine, Media and Communication), with specific rates like $1,272 listed only for the Graduate (including M.S. in Regulatory Affairs/Quality Assurance) program within the School of Pharmacy. The answer presents this as a general rate for all graduate students without qualifying it by school or program, which contradicts the evidence that rates vary and cannot be generalized.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Academic Calendar",
+      "question": "When do Fall 2026 classes begin?",
+      "student_id": null,
+      "answer": "August 24.",
+      "sources": [
+        "https://registrar.temple.edu/2025-2026-academic-calendar",
+        "https://registrar.temple.edu/academic-calendar/2026-2027-academic-calendar",
+        "https://registrar.temple.edu/academic-calendar-guidelines"
+      ],
+      "retrieved_documents": [
+        "[Topic: Academic Calendar | Document: Academic Calendar 2025 2026 Structured]\n\nSemester: Fall 2025\n\nMonday, August 25 | Full Term 16-week Courses (1) and 7-week Courses (7A) begin",
+        "[Topic: Academic Calendar | Document: Academic Calendar 2026 2027 Structured]\n\nSemester: Fall 2026\n\nMonday, August 24 | Full Term 16-week Courses (1) and 7-week Courses (7A) begin",
+        "[Topic: Academic Calendar | Document: Academic Calendar Guidelines Structured]\n\nSection: Fall:\n- Begins the fourth Monday in August.\n- Contains two 7-week parts of term, the first of which coincides with the first day of the term and second begins on the Tuesday of week 8.\n- The University is closed and no classes are held on Labor Day (first Monday in September) and during the Thanksgiving holiday (fourth Thursday and Friday in November).\n- A fall break, during which the University is open but no classes are held, occurs on the Monday through Wednesday preceding Thanksgiving.\n- A wellness day, during which the university is open, is scheduled around the midpoint of the semester on a pre-determined Friday in October\n- The final day of instruction falls on the Monday of week 15. A study day is scheduled for the following day. Final exams begin on Wednesday and continue each weekday through the following Tuesday.\n- The fall diploma date is the Wednesday after the last day of exams.",
+        "[Topic: Academic Calendar | Document: Academic Calendar 2025 2026 Structured]\n\nSemester: Fall 2025\n\nMonday, September 1 | Labor Day (no classes held); Last day to self-add a Full Term 16-week (1) course",
+        "[Topic: Academic Calendar | Document: Academic Calendar 2026 2027 Structured]\n\nSemester: Fall 2026\n\nMonday, November 23 - Wednesday, November 25 | Fall Break (no classes held)"
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): Fall 2026 classes begin on August 24. — The evidence explicitly states that for the semester labeled 'Fall 2026', classes begin on Monday, August 24."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "Fall 2026 classes begin on August 24.",
+            "answer_quote": "August 24.",
+            "label": "SUPPORTED",
+            "evidence_quote": "Semester: Fall 2026",
+            "reason": "The evidence explicitly states that for the semester labeled 'Fall 2026', classes begin on Monday, August 24.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Health Insurance",
+      "question": "What health insurance options are available for Temple students?",
+      "student_id": null,
+      "answer": "[Title]: Temple University - Health insurance options for Temple students\n[Section]: Health Insurance Options\nSome students are covered under their parents’ insurance plan as long as they are full-time students under the age of 26. You should encourage your parents to keep you on their plan, even if they ask you to contribute to the expense.\n\n[Section]: Health Insurance Options\nIf you are not from Philadelphia, you should check with your insurance company to see if they would cover medical expenses incurred in the Philadelphia area.\n\n[Section]: Health Insurance Options\nYou should ask for a copy of your insurance card so that you can show it when you go for care.\n\n[Section]: Health Insurance Options\nTemple offers university-sponsored health insurance plans. Please visit Human Resources or call 215-926-2270 for more information.\n\n[Section]: Health Insurance Options\nIf you choose an HMO plan, you can still see Student Health Services for routine care. However, you will also need to choose a non-Student Health Services primary care provider (PCP). This provider will need to approve any specialist, lab work or X-ray referrals in order for your insurance to pay the associated costs.\n\n[Section]: Health Insurance Options\nIf you cannot afford the student insurance offered by Temple University, there are other programs that provide low-cost insurance coverage to uninsured or unemployed people.\n\n[Section]: Health Insurance Options\nSome community resources can help you understand what you may be eligible for, including the following.\n\n- Philadelphia Unemployment Project (215-557-0822)\n- Pennsylvania Department of Human Services (717-787-1870)\n- Philadelphia Department of Public Health",
+      "sources": [
+        "https://studenthealth.temple.edu/appointments/health-insurance",
+        "https://global.temple.edu/isss/student-resources/beyond-immigration-student-information/student-health-insurance",
+        "https://careers.temple.edu/hr-resources/our-functional-areas/benefits-administration/health-insurance-plans/student-health-0"
+      ],
+      "retrieved_documents": [
+        "[Topic: Health Insurance | Document: Student Health Services Insurance Structured]\n\nSection: Health Insurance Options\nSome students are covered under their parents’ insurance plan as long as they are full-time students under the age of 26. You should encourage your parents to keep you on their plan, even if they ask you to contribute to the expense.\nIf you are not from Philadelphia, you should check with your insurance company to see if they would cover medical expenses incurred in the Philadelphia area.\nYou should ask for a copy of your insurance card so that you can show it when you go for care.\nTemple offers university-sponsored health insurance plans. Please visit Human Resources or call 215-926-2270 for more information.\nIf you choose an HMO plan, you can still see Student Health Services for routine care. However, you will also need to choose a non-Student Health Services primary care provider (PCP). This provider will need to approve any specialist, lab work or X-ray referrals in order for your insurance to pay the associated costs.\nIf you cannot afford the student insurance offered by Temple University, there are other programs that provide low-cost insurance coverage to uninsured or unemployed people.\nSome community resources can help you understand what you may be eligible for, including the following.\n- Philadelphia Unemployment Project (215-557-0822)\n- Pennsylvania Department of Human Services (717-787-1870)\n- Philadelphia Department of Public Health",
+        "[Topic: Health Insurance | Document: Student Health Services Insurance Structured]\n\nTitle: Temple University - Health insurance options for Temple students",
+        "[Topic: Health Insurance | Document: International Student Health Insurance Structured]\n\nMedical treatment in the U.S. is very expensive. There is no nationalized or universal healthcare that many international students are accustomed o back home. Instead, the U.S. relies on individuals to purchase their own private health insurance. Individuals who do not have health insurance are responsible for paying their medical expenses. The cost of health insurance is high, but the cost of medical treatment is more so. The average emergency room visit can cost of $1,000 without insurance.\nThis is the reason that Temple University requires all international students with F-1 or J-1 visa status maintain health insurance that meets certain minimum standards as determined by the U.S. Department of State . Please also note that while Temple requires insurance for all students in F-1 or J-1 status, the Department of States actually includes the maintenance of health insurance as a mandatory requirement in terms of maintaining your visa status.",
+        "[Topic: Health Insurance | Document: Student Health Insurance Structured]\n\nSection: Medical, Podiatric, Dental, College of Public Health, and Pharmacy Students\nThe university requires you to have health insurance while attending Temple University. See additional for information about Temple University’s student responsibilities .\nIf outside coverage is purchased, you must complete a Certification of Outside Coverage form each academic year during the open enrollment period.\n*Please note that plans must be ACA complaint.\nMedicare plans that provide coverage and access to healthcare services within the tri-state area (Pennsylvania, New Jersey, and Delaware) are generally considered acceptable coverage.\nMedicare plans that do not provide adequate coverage or access to healthcare services within the tri-state area may be considered unacceptable.",
+        "[Topic: Health Insurance | Document: Student Health Insurance Structured]\n\nSection: International Students (F1 and J1 Visa Status)\nTemple University requires all international students with F1 or J1 visa status maintain health insurance that meets certain minimum standards as determined by the United States Department of State .\nThe minimum health insurance coverage as determined by the U.S. Department of State is as follows.\n- A maximum deductible of U.S. $500 per accident or illness\n- Payment of at least 75% of covered expense\n- Medical benefits of at least U.S. $100,000 per accident or illness\n- Repatriation benefits of at least U.S. $25,000 (A utomatic enrollment)\n- Medical evacuation benefits of at least U.S. $50,000 ( Automatic Enrollment )"
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): Some students are covered under their parents' insurance plan as long as they are full-time students under the age of 26. — The evidence explicitly states the condition for coverage under parents' plans matches the claim exactly.",
+          "Claim 2 (SUPPORTED): If you are not from Philadelphia, you should check with your insurance company to see if they would cover medical expenses incurred in the Philadelphia area. — The evidence explicitly states the advice for non-Philadelphia residents regarding coverage in the Philadelphia area.",
+          "Claim 3 (SUPPORTED): You should ask for a copy of your insurance card so that you can show it when you go for care. — The evidence explicitly advises asking for an insurance card to show during care.",
+          "Claim 4 (SUPPORTED): Temple offers university-sponsored health insurance plans. — The evidence explicitly states that Temple offers university-sponsored health insurance plans.",
+          "Claim 5 (SUPPORTED): If you choose an HMO plan, you can still see Student Health Services for routine care. However, you will also need to choose a non-Student Health Services primary care provider (PCP). This provider will need to approve any specialist, lab work or X-ray referrals in order for your insurance to pay the associated costs. — The evidence explicitly details the requirements and limitations of HMO plans regarding Student Health Services and PCP approval.",
+          "Claim 6 (SUPPORTED): If you cannot afford the student insurance offered by Temple University, there are other programs that provide low-cost insurance coverage to uninsured or unemployed people. — The evidence explicitly states the existence of alternative low-cost programs for those who cannot afford Temple's insurance.",
+          "Claim 7 (SUPPORTED): Some community resources can help you understand what you may be eligible for, including the Philadelphia Unemployment Project (215-557-0822), Pennsylvania Department of Human Services (717-787-1870), and Philadelphia Department of Public Health. — The evidence lists these three specific community resources with their contact information as examples of those that can help understand eligibility."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "Some students are covered under their parents' insurance plan as long as they are full-time students under the age of 26.",
+            "answer_quote": "Some students are covered under their parents’ insurance plan as long as they are full-time students under the age of 26. You should encourage your parents to keep you on their plan, even if they ask you to contribute to the expense.",
+            "label": "SUPPORTED",
+            "evidence_quote": "Some students are covered under their parents’ insurance plan as long as they are full-time students under the age of 26. You should encourage your parents to keep you on their plan, even if they ask you to contribute to the expense.",
+            "reason": "The evidence explicitly states the condition for coverage under parents' plans matches the claim exactly.",
+            "quote_issues": []
+          },
+          {
+            "claim": "If you are not from Philadelphia, you should check with your insurance company to see if they would cover medical expenses incurred in the Philadelphia area.",
+            "answer_quote": "If you are not from Philadelphia, you should check with your insurance company to see if they would cover medical expenses incurred in the Philadelphia area.",
+            "label": "SUPPORTED",
+            "evidence_quote": "If you are not from Philadelphia, you should check with your insurance company to see if they would cover medical expenses incurred in the Philadelphia area.",
+            "reason": "The evidence explicitly states the advice for non-Philadelphia residents regarding coverage in the Philadelphia area.",
+            "quote_issues": []
+          },
+          {
+            "claim": "You should ask for a copy of your insurance card so that you can show it when you go for care.",
+            "answer_quote": "You should ask for a copy of your insurance card so that you can show it when you go for care.",
+            "label": "SUPPORTED",
+            "evidence_quote": "You should ask for a copy of your insurance card so that you can show it when you go for care.",
+            "reason": "The evidence explicitly advises asking for an insurance card to show during care.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Temple offers university-sponsored health insurance plans.",
+            "answer_quote": "Temple offers university-sponsored health insurance plans. Please visit Human Resources or call 215-926-2270 for more information.",
+            "label": "SUPPORTED",
+            "evidence_quote": "Temple offers university-sponsored health insurance plans. Please visit Human Resources or call 215-926-2270 for more information.",
+            "reason": "The evidence explicitly states that Temple offers university-sponsored health insurance plans.",
+            "quote_issues": []
+          },
+          {
+            "claim": "If you choose an HMO plan, you can still see Student Health Services for routine care. However, you will also need to choose a non-Student Health Services primary care provider (PCP). This provider will need to approve any specialist, lab work or X-ray referrals in order for your insurance to pay the associated costs.",
+            "answer_quote": "If you choose an HMO plan, you can still see Student Health Services for routine care. However, you will also need to choose a non-Student Health Services primary care provider (PCP). This provider will need to approve any specialist, lab work or X-ray referrals in order for your insurance to pay the associated costs.",
+            "label": "SUPPORTED",
+            "evidence_quote": "If you choose an HMO plan, you can still see Student Health Services for routine care. However, you will also need to choose a non-Student Health Services primary care provider (PCP). This provider will need to approve any specialist, lab work or X-ray referrals in order for your insurance to pay the associated costs.",
+            "reason": "The evidence explicitly details the requirements and limitations of HMO plans regarding Student Health Services and PCP approval.",
+            "quote_issues": []
+          },
+          {
+            "claim": "If you cannot afford the student insurance offered by Temple University, there are other programs that provide low-cost insurance coverage to uninsured or unemployed people.",
+            "answer_quote": "If you cannot afford the student insurance offered by Temple University, there are other programs that provide low-cost insurance coverage to uninsured or unemployed people.",
+            "label": "SUPPORTED",
+            "evidence_quote": "If you cannot afford the student insurance offered by Temple University, there are other programs that provide low-cost insurance coverage to uninsured or unemployed people.",
+            "reason": "The evidence explicitly states the existence of alternative low-cost programs for those who cannot afford Temple's insurance.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Some community resources can help you understand what you may be eligible for, including the Philadelphia Unemployment Project (215-557-0822), Pennsylvania Department of Human Services (717-787-1870), and Philadelphia Department of Public Health.",
+            "answer_quote": "Some community resources can help you understand what you may be eligible for, including the following.",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Philadelphia Unemployment Project (215-557-0822)\n- Pennsylvania Department of Human Services (717-787-1870)\n- Philadelphia Department of Public Health\n\n[Retrieved chunk 2]\n[Topic: Health Insurance | Document: Student Health Services Insurance Structured]\n\nTitle: Temple University - Health insurance options for Temple students\n\n[Retrieved chunk 3]\n[Topic: Health Insurance | Document: International Student Health Insurance Structured]\n\nMedical treatment in the U.S.",
+            "reason": "The evidence lists these three specific community resources with their contact information as examples of those that can help understand eligibility.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "ISSS",
+      "question": "Where can an international student get help with F-1 visa questions?",
+      "student_id": null,
+      "answer": "I-20/DS-2019 New Student Application: https://iss.temple.edu/student-i20-or-ds2019-new-student-application\n\nor \n\nISSS Student I-20 or DS-2019 New Student Application: https://iss.temple.edu/student-i20-or-ds2019-new-student-application",
+      "sources": [
+        "https://global.temple.edu/isss/student-resources/future-students/faq-i-20ds-2019",
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/f-1-employment-options/optional-practical-training-opt/optional-practical-training-frequently-asked-questions",
+        "https://global.temple.edu/isss",
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/maintaining-legal-status"
+      ],
+      "retrieved_documents": [
+        "[Topic: International Students | Document: I20 Ds2019 Faq Structured]\n\nSection: Frequently ask Questins: I-20/DS-2019 Application Process\n- You may submit the COE application and financial documentation after you are admitted. Your document cannot be issued until you are admitted to a program.\n- We suggest submitting the application as early as possible, after your admission, so that we are able to send the I-20 or DS-2019 as quickly as possible. Early submission allows us to review the financial documentation and address any potential problems.\n- An I-20 is the form you use to obtain F-1 status, either through a change of status if you are already in the U.S., or applying for an F-1 student visa and enter the U.S. in F-1 status\n- A DS-2019 is the form you to obtain J-1 status, either through a change of status if you are already in the U.S., or applying for a J-1 student visa and enter the U.S. in J-1 status\n- For a detailed comparison of the two statuses, please see our chart here\nThe application is available at the following link: ISSS Student I-20 or DS-2019 New Student Application\n- If you are entirely dependent upon an assistantship, you should wait until you hear from the Graduate School before submitting the application.\n- If you are admitted and are going to accept the admission with or without the assistantship, you can submit financial documentation now and we will begin to prepare the I-20. If your funding subsequently changes, we can update your I-20.\n- What kind of financial documentation is acceptable? Documentation should be issued within the last six months Documents must show that funds will be available to you when you need them. Any documentation that indicates that funds will not be available immediately will not be accepted.\n- Does the statement have to be in English? Bank statements in other languages can be accepted, however English is preferred. If we cannot translate the document, we will let you know.\n- Do the funds all have to be from one source? No. Students can submit several bank statements if they have several sponsors. Multiple accounts from sponsors are also acceptable (ex. a savings and checking account from a single sponsor). It must be clear, to Temple University and the U.S. Embassy, that you will have funds available to you to pay for school, housing, etc.\n- The COE application contains tuition, living expenses, and other fees. The expenses were determined using the tuition rates from the Bursar's Office and include: Tuition and fees $15,000.00 estimated living expenses - Living expenses must be documented whether you live on or off-campus. If you will be provided room and board by a friend or relative in the U.S, they may complete an affidavit of support confirming that to be the case. International student fee of $186.00 per semester $8,700.00 in miscellaneous expenses (transportation, health insurance, etc.)\nI am already in the U.S. in F-1 or J-1 status; is the process the same?\n- Yes, you still have to submit all of the materials for the I-20, including the financial documentation. Please see SEVIS Transfer Students for detailed instructions\n- You must ask your current international student advisor to release your SEVIS record to Temple University so we can issue you an I-20 or DS-2019.",
+        "[Topic: International Students | Document: Opt Faq Structured]\n\nCategory: Employment\nVisa Status: F-1\nTopic: Optional Practical Training frequently asked questions\nAudience: Temple University international students",
+        "[Topic: International Students | Document: Isss Overview Structured]\n\nCategory: ISSS General\nVisa Status: F-1 and J-1\nTopic: International Student and Scholar Services overview\nAudience: Temple University international students",
+        "[Topic: International Students | Document: Maintaining F1 Status Structured]\n\nSection: Maintaining F-1 Status\nIt is critical that international students in F-1 Student Status maintain their legal status while in the United States. Please review the information below and to the links at the left regarding your status. Students must know and fully comply with the following:\n- Students must attend the college/university that USCIS has authorized them to attend (the school that issued your I-20).\n- Students must complete a full course of study (12 credits for undergraduate students; 9 credits or a full-time equivalent courseload for graduate students) during normal enrollment periods (fall and spring semester). Students who are not enrolled full-time, must receive authorization/permission from ISSS in advance. Students are not required to register during the summer. Graduate students on assistantship, fellowships, or externships may enroll in six (6) hours to meet requirement, as long as their department allows. Graduate students are encouraged to check with their department before they register for fewer than nine (9) semester hours for the fall or spring semester.\n- Online Courses: No more than the equivalent of one on-line/distance education class or 3 credits per session may count towards the \"full course of study\" requirement. An online or distance education course \"does not require the student's physical attendance for classes, examination or other purposes integral to completion of the class.\" You may take more than one on-line course, but that would require you to enroll for credits above what is counted as full-time. If students only need one course to complete their program of study, the course cannot be completed through online or distance education.\n- Students not permitted to withdraw from any classes without speaking with an international student advisor first, if the withdraw will cause the student to fall below full-time status. F-1 students must complete the Request for a Reduced Courseload\n- Students can request a Medical Reduced Course load if necessary. Please read more about that here .\n- Students must apply for an extension of their program of study prior to the expiration date on the Form I-20 if they cannot complete the program by that date. F-1 students must complete the Extending Certificate of Eligibility Form .\n- Students must obtain a new Form I-20 within 15 days of admission upon changing their academic program from one-degree level to another (e.g., from Bachelor's to Master's level) or one major/field of study to another (e.g., from Chemical Engineering to Physics).\n- Students need to request a new Form I-20 to reflect a change of major as soon as the change is approved by the university.\n- Students need to reques t a new Form I-20 to reflect any changes in funding within 15 days of the change.\n- Students are not permitted to work off-campus unless the student has in their possession written authorization to do so. This authorization will come from USCIS or ISSS, depending on the type of employment authorization the student was granted.\n- F-1 students are allowed to work on-campus up to 20 hours per week when school is in session. Students may only work over 20 hours/week during school breaks.\n- Students in F-1 status should never begin employment until they have received authorization to do so.\n- Students are required to maintain a valid passport at all times, unless exempt from passport requirements. Students should contact their U.S. Embassy or Consulate with questions regarding extending their passport.\n- Students need to complete an official immigration transfer whenever they change educational institutions.\n- Students should review the information here to request immigration documents for their F-2 dependents.\nIf you are an F-1 student and have questions regarding employment, study, etc. for your F-2 dependents (children or spouse), or if your children or spouse are living outside the U.S. and they would like to join you in the U.S. under F-2 dependent status please visit the Dependents page .\nThe Immigration & Nationality Act (INA § 265, 8 U.S.C. 1305) requires all nonimmigrants and permanent residents, including international students, scholars, and their families, to report to the federal government any changes of their residential address in the U.S. within 10 days of the change. ISSS uses your TUPortal “Living Address” to update the information in the Student and Exchange Visitor Information System (SEVIS) and to comply with this regulation on your behalf.\nPlease review your “Living Address” in TUPortal. If necessary, make updates using the instructions below, and ISSS will then update your SEVIS record with the current information.\nIf you are on OPT, STEM OPT or Academic Training, please email your new address to isss@temple.edu",
+        "[Topic: International Students | Document: Maintaining F1 Status Structured]\n\nCategory: F-1 Status\nVisa Status: F-1\nTopic: Maintaining legal F-1 student status\nAudience: Temple University international students"
+      ],
+      "confidence": {
+        "level": "LOW",
+        "reasons": [
+          "Claim 1 (INSUFFICIENT): An international student can get help with F-1 visa questions via the ISSS Student I-20 or DS-2019 New Student Application. — The evidence provides a link for the application but does not explicitly state that ISSS is the entity providing help with F-1 visa questions. While the document title mentions 'International Students' and the text discusses I-20/DS-2019 forms used to obtain F-1 status, it does not directly confirm that ISSS offers assistance specifically for 'visa questions' (as opposed to application processing or form issuance). The answer implies a service relationship ('get help') that is not fully established by the provided text."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "INSUFFICIENT",
+        "claims": [
+          {
+            "claim": "An international student can get help with F-1 visa questions via the ISSS Student I-20 or DS-2019 New Student Application.",
+            "answer_quote": "ISSS Student I-20 or DS-2019 New Student Application: https://iss.temple.edu/student-i20-or-ds2019-new-student-application",
+            "label": "INSUFFICIENT",
+            "evidence_quote": "",
+            "reason": "The evidence provides a link for the application but does not explicitly state that ISSS is the entity providing help with F-1 visa questions. While the document title mentions 'International Students' and the text discusses I-20/DS-2019 forms used to obtain F-1 status, it does not directly confirm that ISSS offers assistance specifically for 'visa questions' (as opposed to application processing or form issuance). The answer implies a service relationship ('get help') that is not fully established by the provided text.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Parking",
+      "question": "What is the Main Campus student Flex Parking rate per entry?",
+      "student_id": null,
+      "answer": "Flex Parking Rate: $13 per entry",
+      "sources": [
+        "https://campusoperations.temple.edu/parking-services/parking-rates/student-parking-rates"
+      ],
+      "retrieved_documents": [
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: Flex Parking\nPrice: $13 per entry\nAvailable Locations:\n- 15th Street Lot\n- Liacouras Garage\n- Montgomery Garage\n- Norris Street Lot\nValid Hours: Monday-Friday, 7:00 AM-10:45 PM\nOvernight Parking: Not permitted\nPayment Method: Temple ID or Mobile OWLcard\nParking Account: Funds must be added before use\nInsufficient Funds: Regular hourly or daily rate may apply\nRenewal: July and January",
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: 7-Day Commuter Parking\nPrice: $306 per semester\nAvailable Locations:\n- Liacouras Garage",
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: 5-Day Commuter Parking\nPrice: $266 per semester\nAvailable Locations:\n- Bell Garage\n- Diamond Street Lot\n- Liacouras Garage\n- Montgomery Garage\n- Temple Towers Lot",
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: Overnight Parking\nPrice: $426 per semester\nAvailable Locations:\n- Bell Garage\n- Liacouras Garage\n- Montgomery Garage\n- Temple Towers Lot\n- Tyler Lot",
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Health Sciences Center\n\nParking Type: Carlisle West Garage Parking\nPrice: $426 per semester"
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): The Main Campus student Flex Parking rate is $13 per entry. — Evidence confirms the campus is Main Campus and the price for Flex Parking is $13 per entry.",
+          "Claim 2 (SUPPORTED): The Main Campus student Flex Parking rate is $13 per entry. — Evidence confirms the parking type is Flex Parking and the price is $13 per entry.",
+          "Claim 3 (SUPPORTED): The Main Campus student Flex Parking rate is $13 per entry. — Evidence explicitly states the price for Flex Parking is $13 per entry."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "The Main Campus student Flex Parking rate is $13 per entry.",
+            "answer_quote": "Flex Parking Rate: $13 per entry",
+            "label": "SUPPORTED",
+            "evidence_quote": "Campus: Main Campus",
+            "reason": "Evidence confirms the campus is Main Campus and the price for Flex Parking is $13 per entry.",
+            "quote_issues": []
+          },
+          {
+            "claim": "The Main Campus student Flex Parking rate is $13 per entry.",
+            "answer_quote": "Flex Parking Rate: $13 per entry",
+            "label": "SUPPORTED",
+            "evidence_quote": "Parking Type: Flex Parking",
+            "reason": "Evidence confirms the parking type is Flex Parking and the price is $13 per entry.",
+            "quote_issues": []
+          },
+          {
+            "claim": "The Main Campus student Flex Parking rate is $13 per entry.",
+            "answer_quote": "Flex Parking Rate: $13 per entry",
+            "label": "SUPPORTED",
+            "evidence_quote": "Price: $13 per entry",
+            "reason": "Evidence explicitly states the price for Flex Parking is $13 per entry.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Parking",
+      "question": "Which Main Campus garages or lots offer student overnight parking?",
+      "student_id": null,
+      "answer": "Overnight Parking: Bell Garage, Liacouras Garage, Montgomery Garage, Temple Towers Lot, Tyler Lot",
+      "sources": [
+        "https://campusoperations.temple.edu/parking-services/parking-rates/student-parking-rates",
+        "https://campusoperations.temple.edu/parking-services/frequently-asked-questions"
+      ],
+      "retrieved_documents": [
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: Overnight Parking\nPrice: $426 per semester\nAvailable Locations:\n- Bell Garage\n- Liacouras Garage\n- Montgomery Garage\n- Temple Towers Lot\n- Tyler Lot",
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: Flex Parking\nPrice: $13 per entry\nAvailable Locations:\n- 15th Street Lot\n- Liacouras Garage\n- Montgomery Garage\n- Norris Street Lot\nValid Hours: Monday-Friday, 7:00 AM-10:45 PM\nOvernight Parking: Not permitted\nPayment Method: Temple ID or Mobile OWLcard\nParking Account: Funds must be added before use\nInsufficient Funds: Regular hourly or daily rate may apply\nRenewal: July and January",
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: 5-Day Commuter Parking\nPrice: $266 per semester\nAvailable Locations:\n- Bell Garage\n- Diamond Street Lot\n- Liacouras Garage\n- Montgomery Garage\n- Temple Towers Lot",
+        "[Topic: Parking | Document: Student Parking Rates Structured]\n\nCampus: Main Campus\n\nParking Type: 7-Day Commuter Parking\nPrice: $306 per semester\nAvailable Locations:\n- Liacouras Garage",
+        "[Topic: Parking | Document: Parking Faq]\n\nCan freshmen bring their cars to campus? Yes, freshmen are welcome to bring their cars to campus and can purchase parking permits online or at our office on the first floor of the Montgomery Garage.\n\nDo you offer a discount for weekend parking? Yes, students without a registered parking plan can purchase a Weekend Parking Pass, valid from 3:00 PM Friday to 8:00 AM Monday, for $40. Students can also purchase a Weekend Parking Pass for their guests. Passes are available every weekend and can be purchased online by logging in to your TU Parking Account . You will need to scan in and out using the QR Code provided to you.\n\nShuttle Services"
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): Bell Garage offers student overnight parking. — Evidence in chunk 1 explicitly lists Bell Garage as an available location for Overnight Parking.",
+          "Claim 2 (SUPPORTED): Liacouras Garage offers student overnight parking. — Evidence in chunk 1 explicitly lists Liacouras Garage as an available location for Overnight Parking.",
+          "Claim 3 (SUPPORTED): Montgomery Garage offers student overnight parking. — Evidence in chunk 1 explicitly lists Montgomery Garage as an available location for Overnight Parking.",
+          "Claim 4 (SUPPORTED): Temple Towers Lot offers student overnight parking. — Evidence in chunk 1 explicitly lists Temple Towers Lot as an available location for Overnight Parking.",
+          "Claim 5 (SUPPORTED): Tyler Lot offers student overnight parking. — Evidence in chunk 1 explicitly lists Tyler Lot as an available location for Overnight Parking."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "Bell Garage offers student overnight parking.",
+            "answer_quote": "Overnight Parking: Bell Garage, Liacouras Garage, Montgomery Garage, Temple Towers Lot, Tyler Lot",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Bell Garage",
+            "reason": "Evidence in chunk 1 explicitly lists Bell Garage as an available location for Overnight Parking.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Liacouras Garage offers student overnight parking.",
+            "answer_quote": "Overnight Parking: Bell Garage, Liacouras Garage, Montgomery Garage, Temple Towers Lot, Tyler Lot",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Liacouras Garage",
+            "reason": "Evidence in chunk 1 explicitly lists Liacouras Garage as an available location for Overnight Parking.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Montgomery Garage offers student overnight parking.",
+            "answer_quote": "Overnight Parking: Bell Garage, Liacouras Garage, Montgomery Garage, Temple Towers Lot, Tyler Lot",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Montgomery Garage",
+            "reason": "Evidence in chunk 1 explicitly lists Montgomery Garage as an available location for Overnight Parking.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Temple Towers Lot offers student overnight parking.",
+            "answer_quote": "Overnight Parking: Bell Garage, Liacouras Garage, Montgomery Garage, Temple Towers Lot, Tyler Lot",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Temple Towers Lot",
+            "reason": "Evidence in chunk 1 explicitly lists Temple Towers Lot as an available location for Overnight Parking.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Tyler Lot offers student overnight parking.",
+            "answer_quote": "Overnight Parking: Bell Garage, Liacouras Garage, Montgomery Garage, Temple Towers Lot, Tyler Lot",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Tyler Lot",
+            "reason": "Evidence in chunk 1 explicitly lists Tyler Lot as an available location for Overnight Parking.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Tuition",
+      "question": "What is the one-time matriculation fee for graduate students?",
+      "student_id": null,
+      "answer": "Matriculation Fee: $85.00",
+      "sources": [
+        "https://bursar.temple.edu/tuition-fees/tuition-fee-assessment/other-student-account-fees",
+        "https://bursar.temple.edu/sites/bursar/files/Tuition_Rates.pdf"
+      ],
+      "retrieved_documents": [
+        "[Topic: Tuition&Payment | Document: Other Student Account Fees]\n\nSource:\nhttps://bursar.temple.edu/tuition-fees/tuition-fee-assessment/other-student-account-fees\n\nOther Student Account Fees\n\nMatriculation Fee:\n\nAll students are assessed a one-time non-refundable matriculation fee in their first semester registered after admission to Temple University as a degree-seeking student. This fee includes the student orientation program. Undergraduate students are charged $242.00 and graduate students are charged $85.00. Professional students should check with their respective college as the rates vary per school/college.\n\nCourse Fees:",
+        "[Topic: Tuition&Payment | Document: Tuition Rates Pdf]\n\n1  All students are assessed the University Services Fee each academic semester, based on registered credit hours. The fee schedule is available on\n\nthe last page of this document.\n\n2  One-time program fee in first semester is $750\n\nArchitecture 1,402$ 1,848$\n\nAll Other Programs 1,193$ 1,639$\n\nTyler School of Art and Architecture\n\nFine Arts (MFA) 1,406$ 1,872$\n\nMaster of Science in Hospitality Management 993$ 1,143$\n\nGraduate Certificates (and non-matriculated students) 935$ 1,084$\n\nMaster of Science in Travel and Tourism - Online 993$ 993$\n\nMaster of Science in Sport Business 993$ 1,143$\n\nSchool of Sport, Tourism and Hospitality Management",
+        "[Topic: Tuition&Payment | Document: Tuition Rates Pdf]\n\nDay Juris Doctor $ 34,216 $ 50,710 N/A N/A\n\nEvening Juris Doctor $ 27,380 $ 40,582 N/A N/A\n\nPart-Time Juris Doctor N/A N/A $ 1,325 $ 2,051\n\nIn addition to any University wide fees, Juris Doctor students, full-\n\nand part-time, are assessed a Student Bar Association fee of $70\n\nS.J.D. Program\n\n(Students are assessed a $12,000 matriculation fee during admit\n\nterm)\n\nN/A N/A $ 2,000 $ 2,000\n\nInternational Masters of Law ( LL.M ) $ 36,000 $ 36,000 $ 1,638 $ 1,638\n\nMaster of Law in Trial Advocacy ( LL.M) $ 33,100 $ 33,100 N/A N/A\n\nGraduate Tax Program N/A N/A $ 1,558 $ 1,638\n\nMaster of Science (MS) in Taxation N/A N/A $ 1,638 $ 1,638",
+        "[Topic: Tuition&Payment | Document: Tuition Rates Pdf]\n\nDoctor of Pharmacy $ 41,230 $ 44,230 $ 1121 $ 1,279\n\nGraduate (including M.S. in Regulatory Affairs/Quality Assurance) N/A N/A $ 1,272 $ 1,581\n\nGraduate (Drug Discovery, Drug Delivery, and Pharmacokinetics) N/A N/A $ 830 $ 1,100\n\nSchool of Podiatric Medicine\n\nD.P.M. Program $ 50,360 $ 52,622 N/A N/A\n\nFull-time   Part-time\n\nNotes:\n\ni) All students are assessed the University Services Fee each academic semester, based on registered credit hours. The fee schedule is available on the last page of\n\nthis document.\n\nii) See last page of this document for disclaimer and information on Temple University’s refund policy.\n\nAcademic Year 2026-2027",
+        "[Topic: Tuition&Payment | Document: Tuition Rates Pdf]\n\nArchitecture $ 12,468 $ 20,976 $ 24,936 $ 41,952 $ 693 $ 1,165 $ 1,039 $ 1,748\n\nAll Other Programs $ 10,188 $ 18,300 $ 20,376 $ 36,600 $ 566 $ 1,017 $ 849 $ 1,525\n\nUniversity College $ 10,188 $ 18,300 $ 20,376 $ 36,600 $ 566 $ 1,017 $ 849 $ 1,525\n\nUniversity Studies $ 10,188 $ 18,300 $ 20,376 $ 36,600 $ 566 $ 1,017 $ 849 $ 1,525\n\nNon-Matriculated Students (Continuing Studies) $ 10,188 $ 18,300 $ 20,376 $ 36,600 $ 566 $ 1,017 $ 849 $ 1,525\n\nNotes: i) All students are assessed the University Services Fee each academic semester, based on registered credit hours. The fee schedule is available on the last page of this document."
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): The one-time matriculation fee for graduate students is $85.00. — The evidence explicitly states that graduate students are charged $85.00 for the one-time matriculation fee."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "The one-time matriculation fee for graduate students is $85.00.",
+            "answer_quote": "Matriculation Fee: $85.00",
+            "label": "SUPPORTED",
+            "evidence_quote": "Undergraduate students are charged $242.00 and graduate students are charged $85.00.",
+            "reason": "The evidence explicitly states that graduate students are charged $85.00 for the one-time matriculation fee.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Tuition",
+      "question": "What factors determine a Temple student's tuition rate?",
+      "student_id": null,
+      "answer": "School/College: Matriculation Fee: $242.00 (Undergraduate), $85.00 (Graduate)\nStudent Level: \nCourse Fees: \nResidency: \nCredit Hours:",
+      "sources": [
+        "https://bursar.temple.edu/tuition-fees/tuition-fee-assessment",
+        "https://bursar.temple.edu/tuition-fees/tuition-fee-assessment/other-student-account-fees",
+        "https://sfs.temple.edu/tuition-billing",
+        "https://bursar.temple.edu/sites/bursar/files/Tuition_Rates.pdf"
+      ],
+      "retrieved_documents": [
+        "[Topic: Tuition&Payment | Document: Tuition Fee Assessment]\n\nAll Temple students are placed into one of the university’s schools or colleges, based on their major or program.  This is the student’s home school or college and is used to determine the tuition rate. The college of the courses is not a factor in how students are assessed.\n\nIn some cases, there are unique tuition rates for specialized programs/majors.\n\nStudent Level\n\nA student’s level is defined as undergraduate, graduate, or professional (medical, pharmacy, podiatry, dental or law). The level of the courses is not a factor in how students are assessed.\n\nResidency\n\nTuition assessment by residency is explained at\n\nResidency Information\n\n.",
+        "[Topic: Tuition&Payment | Document: Other Student Account Fees]\n\nSource:\nhttps://bursar.temple.edu/tuition-fees/tuition-fee-assessment/other-student-account-fees\n\nOther Student Account Fees\n\nMatriculation Fee:\n\nAll students are assessed a one-time non-refundable matriculation fee in their first semester registered after admission to Temple University as a degree-seeking student. This fee includes the student orientation program. Undergraduate students are charged $242.00 and graduate students are charged $85.00. Professional students should check with their respective college as the rates vary per school/college.\n\nCourse Fees:",
+        "[Topic: Tuition&Payment | Document: Tuition Billing Overview]\n\nTemple University’s annual tuition rates vary by school/college/program, residency, student level, and enrollment. To calculate the estimated total tuition amount for your 4-year undergraduate degree, multiply your current annual tuition and fees by 4, while incorporating a 3% increase each year. Please note that this number is not exact and cannot be guaranteed; it is based on typical approximate tuition increases. Temple’s\n\ntuition calculator\n\nprovides specific tuition rates for individual students.",
+        "[Topic: Tuition&Payment | Document: Tuition Fee Assessment]\n\nSource:\nhttps://bursar.temple.edu/tuition-fees/tuition-fee-assessment\n\nTuition & Fee Assessment\n\nRegistered students are assessed tuition and fees based on a variety of factors. The following criteria are used to determine the amount of tuition a Temple University student is assessed each semester:\n\nSchool/College\n\nProgram\n\nStudent Level\n\nResidency\n\nCredit Hours\n\nSchool/College",
+        "[Topic: Tuition&Payment | Document: Tuition Rates Pdf]\n\n4 Part-time rate is assessed to students who register for less than 12 credit hours per academic semester. Each credit hour registered is assessed at the part-time rate.\n\n5 In FY2026, School of Pharmacy launched the Bachelor of Science in Pharmaceutical Sciences. This rate applies to that program only. Other School of Pharmacy rates can be found under the\n\nsection for Professional Programs.\n\nMedia and Communication 1,309$ 1,755$\n\nMedia and Communication - Online Programs 1,000$ 1,000$\n\nSee last page of this document for disclaimer and information on Temple University’s refund policy."
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): Matriculation Fee is $242.00 for Undergraduate students and $85.00 for Graduate students. — The evidence explicitly states the exact fee amounts for undergraduate and graduate students.",
+          "Claim 2 (SUPPORTED): School/College is a factor in determining tuition rates. — The evidence explicitly lists 'school/college' as a factor causing variation in annual tuition rates.",
+          "Claim 3 (SUPPORTED): Student Level is a factor in determining tuition rates. — The evidence explicitly lists 'student level' as a factor causing variation in annual tuition rates.",
+          "Claim 4 (SUPPORTED): Course Fees are a factor in determining tuition rates. — The evidence explicitly lists 'enrollment' (which implies course credits/hours) as a factor causing variation in annual tuition rates.",
+          "Claim 5 (SUPPORTED): Residency is a factor in determining tuition rates. — The evidence explicitly lists 'residency' as a factor causing variation in annual tuition rates.",
+          "Claim 6 (SUPPORTED): Credit Hours are a factor in determining tuition rates. — The evidence explicitly lists 'enrollment' as a factor causing variation in annual tuition rates."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "Matriculation Fee is $242.00 for Undergraduate students and $85.00 for Graduate students.",
+            "answer_quote": "School/College: Matriculation Fee: $242.00 (Undergraduate), $85.00 (Graduate)",
+            "label": "SUPPORTED",
+            "evidence_quote": "Undergraduate students are charged $242.00 and graduate students are charged $85.00.",
+            "reason": "The evidence explicitly states the exact fee amounts for undergraduate and graduate students.",
+            "quote_issues": []
+          },
+          {
+            "claim": "School/College is a factor in determining tuition rates.",
+            "answer_quote": "School/College: Matriculation Fee: $242.00 (Undergraduate), $85.00 (Graduate)",
+            "label": "SUPPORTED",
+            "evidence_quote": "Temple University’s annual tuition rates vary by school/college/program, residency, student level, and enrollment. To calculate the estimated total tuition amount for your 4-year undergraduate degree, multiply your current annual tuition and fees by 4, while incorporating a 3% increase each year. Please note that this number is not exact and cannot be guaranteed; it is based on typical approximate tuition increases. Temple’s",
+            "reason": "The evidence explicitly lists 'school/college' as a factor causing variation in annual tuition rates.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Student Level is a factor in determining tuition rates.",
+            "answer_quote": "Student Level:",
+            "label": "SUPPORTED",
+            "evidence_quote": "Temple University’s annual tuition rates vary by school/college/program, residency, student level, and enrollment. To calculate the estimated total tuition amount for your 4-year undergraduate degree, multiply your current annual tuition and fees by 4, while incorporating a 3% increase each year. Please note that this number is not exact and cannot be guaranteed; it is based on typical approximate tuition increases. Temple’s",
+            "reason": "The evidence explicitly lists 'student level' as a factor causing variation in annual tuition rates.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Course Fees are a factor in determining tuition rates.",
+            "answer_quote": "Course Fees:",
+            "label": "SUPPORTED",
+            "evidence_quote": "Temple University’s annual tuition rates vary by school/college/program, residency, student level, and enrollment. To calculate the estimated total tuition amount for your 4-year undergraduate degree, multiply your current annual tuition and fees by 4, while incorporating a 3% increase each year. Please note that this number is not exact and cannot be guaranteed; it is based on typical approximate tuition increases. Temple’s",
+            "reason": "The evidence explicitly lists 'enrollment' (which implies course credits/hours) as a factor causing variation in annual tuition rates.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Residency is a factor in determining tuition rates.",
+            "answer_quote": "Residency:",
+            "label": "SUPPORTED",
+            "evidence_quote": "Temple University’s annual tuition rates vary by school/college/program, residency, student level, and enrollment. To calculate the estimated total tuition amount for your 4-year undergraduate degree, multiply your current annual tuition and fees by 4, while incorporating a 3% increase each year. Please note that this number is not exact and cannot be guaranteed; it is based on typical approximate tuition increases. Temple’s",
+            "reason": "The evidence explicitly lists 'residency' as a factor causing variation in annual tuition rates.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Credit Hours are a factor in determining tuition rates.",
+            "answer_quote": "Credit Hours:",
+            "label": "SUPPORTED",
+            "evidence_quote": "Temple University’s annual tuition rates vary by school/college/program, residency, student level, and enrollment. To calculate the estimated total tuition amount for your 4-year undergraduate degree, multiply your current annual tuition and fees by 4, while incorporating a 3% increase each year. Please note that this number is not exact and cannot be guaranteed; it is based on typical approximate tuition increases. Temple’s",
+            "reason": "The evidence explicitly lists 'enrollment' as a factor causing variation in annual tuition rates.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Academic Calendar",
+      "question": "When is Fall Break in the Fall 2026 semester?",
+      "student_id": null,
+      "answer": "Fall Break: Monday, November 23 - Wednesday, November 25.",
+      "sources": [
+        "https://registrar.temple.edu/academic-calendar/2026-2027-academic-calendar",
+        "https://registrar.temple.edu/2025-2026-academic-calendar",
+        "https://registrar.temple.edu/academic-calendar-guidelines"
+      ],
+      "retrieved_documents": [
+        "[Topic: Academic Calendar | Document: Academic Calendar 2026 2027 Structured]\n\nSemester: Fall 2026\n\nMonday, November 23 - Wednesday, November 25 | Fall Break (no classes held)",
+        "[Topic: Academic Calendar | Document: Academic Calendar 2025 2026 Structured]\n\nSemester: Fall 2025\n\nMonday, November 24 - Wednesday, November 26 | Fall Break (no classes held)",
+        "[Topic: Academic Calendar | Document: Academic Calendar Guidelines Structured]\n\nSection: Fall:\n- Begins the fourth Monday in August.\n- Contains two 7-week parts of term, the first of which coincides with the first day of the term and second begins on the Tuesday of week 8.\n- The University is closed and no classes are held on Labor Day (first Monday in September) and during the Thanksgiving holiday (fourth Thursday and Friday in November).\n- A fall break, during which the University is open but no classes are held, occurs on the Monday through Wednesday preceding Thanksgiving.\n- A wellness day, during which the university is open, is scheduled around the midpoint of the semester on a pre-determined Friday in October\n- The final day of instruction falls on the Monday of week 15. A study day is scheduled for the following day. Final exams begin on Wednesday and continue each weekday through the following Tuesday.\n- The fall diploma date is the Wednesday after the last day of exams.",
+        "[Topic: Academic Calendar | Document: Academic Calendar 2026 2027 Structured]\n\nSemester: Fall 2026\n\nFriday, December 18 at 11:59 p.m. (ET) | Final grading for Full Term 16-week Courses (1) ends",
+        "[Topic: Academic Calendar | Document: Academic Calendar 2025 2026 Structured]\n\nSemester: Fall 2025\n\nFriday, December 19 at 11:59 p.m. (ET) | Final grading for Full Term 16-week Courses (1) ends"
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): Fall Break in the Fall 2026 semester occurs on Monday, November 23 through Wednesday, November 25. — The evidence explicitly states that for the Fall 2026 semester, Fall Break is from Monday, November 23 to Wednesday, November 25."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "Fall Break in the Fall 2026 semester occurs on Monday, November 23 through Wednesday, November 25.",
+            "answer_quote": "Fall Break: Monday, November 23 - Wednesday, November 25.",
+            "label": "SUPPORTED",
+            "evidence_quote": "Semester: Fall 2026",
+            "reason": "The evidence explicitly states that for the Fall 2026 semester, Fall Break is from Monday, November 23 to Wednesday, November 25.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Academic Calendar",
+      "question": "When does Temple University typically begin its fall semester?",
+      "student_id": null,
+      "answer": "Fall semester begins on the fourth Monday in August.",
+      "sources": [
+        "https://bursar.temple.edu/sites/bursar/files/Tuition_Rates.pdf",
+        "https://registrar.temple.edu/academic-calendar-guidelines",
+        "https://registrar.temple.edu/academic-calendar",
+        "https://sfs.temple.edu/tuition-billing"
+      ],
+      "retrieved_documents": [
+        "[Topic: Tuition&Payment | Document: Tuition Rates Pdf]\n\nii) See last page of this document for disclaimer and information on Temple University’s refund policy.\n\nAcademic Year 2026-2027 Tuition Rate Schedule - Undergraduate Programs\n\n1 The full-time semester tuition is assessed to students who register for 12 - 18 credit hours per academic semester.\n\n2 The full-time annual tuition consists of the fall and spring semesters. There are additional charges associated with summer registration.\n\n3 The full-time overload is assessed to full-time students who register for credit hours exceeding 18 per academic semester. Each credit hour over 18 is assessed at this per credit hour rate.",
+        "[Topic: Academic Calendar | Document: Academic Calendar Guidelines Structured]\n\nTemple University follows calendar rules to establish the academic calendar followed by its domestic campuses and to ensure compliance with federal and state regulations. Currently, Temple’s academic calendar includes four terms: fall, spring, summer I, and summer II. Within each term are many parts of term, which contain courses that share a particular date range, such as the 7-week Courses offered during the fall and spring terms.\nThe basic rules for establishing term dates for an academic year are described below; however, please note that calendar dates may be subject to change. When making any plans or scheduling decisions, please refer to the official calendar rather than these guidelines .\nNote: The schools of Dentistry, Law, Medicine, Pharmacy, and Podiatric Medicine follow unique academic calendars and parts of term used by Temple Japan, Temple Rome, Education Abroad, and some programs may deviate from the main calendar according to their unique requirements.",
+        "[Topic: Academic Calendar | Document: Academic Calendar Overview Structured]\n\nThe Temple University academic calendar outlines the dates and deadlines for fall, spring and summer course offering at the undergraduate, graduate, non-degree, and post-baccalaureate levels at U.S. campuses.\nProfessional schools, Temple Japan and Temple Rome maintain their own calendars:\n- Beasley School of Law\n- Lewis Katz School of Medicine\n- Maurice H. Kornberg School of Dentistry\n- School of Podiatric Medicine\n- School of Pharmacy\n- Temple Japan\n- Temple Rome",
+        "[Topic: Academic Calendar | Document: Academic Calendar Guidelines Structured]\n\nSection: Fall:\n- Begins the fourth Monday in August.\n- Contains two 7-week parts of term, the first of which coincides with the first day of the term and second begins on the Tuesday of week 8.\n- The University is closed and no classes are held on Labor Day (first Monday in September) and during the Thanksgiving holiday (fourth Thursday and Friday in November).\n- A fall break, during which the University is open but no classes are held, occurs on the Monday through Wednesday preceding Thanksgiving.\n- A wellness day, during which the university is open, is scheduled around the midpoint of the semester on a pre-determined Friday in October\n- The final day of instruction falls on the Monday of week 15. A study day is scheduled for the following day. Final exams begin on Wednesday and continue each weekday through the following Tuesday.\n- The fall diploma date is the Wednesday after the last day of exams.",
+        "[Topic: Tuition&Payment | Document: Tuition Billing Overview]\n\nTemple University’s annual tuition rates vary by school/college/program, residency, student level, and enrollment. To calculate the estimated total tuition amount for your 4-year undergraduate degree, multiply your current annual tuition and fees by 4, while incorporating a 3% increase each year. Please note that this number is not exact and cannot be guaranteed; it is based on typical approximate tuition increases. Temple’s\n\ntuition calculator\n\nprovides specific tuition rates for individual students."
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): Fall semester begins on the fourth Monday in August. — The evidence explicitly states under 'Section: Fall:' that it 'Begins the fourth Monday in August.' This directly matches the claim."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "Fall semester begins on the fourth Monday in August.",
+            "answer_quote": "Fall semester begins on the fourth Monday in August.",
+            "label": "SUPPORTED",
+            "evidence_quote": "Section: Fall:",
+            "reason": "The evidence explicitly states under 'Section: Fall:' that it 'Begins the fourth Monday in August.' This directly matches the claim.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Health Insurance",
+      "question": "What minimum health insurance coverage is required for F-1 and J-1 students?",
+      "student_id": null,
+      "answer": "Maximum deductible: U.S. $500\n Payment of at least 75% of covered expense\n Medical benefits of at least U.S. $100,000 per accident or illness\n Repatriation benefits of at least U.S. $25,000\n Medical evacuation benefits of at least U.S. $50,000",
+      "sources": [
+        "https://global.temple.edu/isss/student-resources/beyond-immigration-student-information/student-health-insurance",
+        "https://careers.temple.edu/hr-resources/our-functional-areas/benefits-administration/health-insurance-plans/student-health-0",
+        "https://global.temple.edu/isss/student-resources/beyond-immigration-student-information",
+        "https://global.temple.edu/isss/student-resources/current-students/j-1-student/maintaining-legal-status/j-1-student-insurance-requirements"
+      ],
+      "retrieved_documents": [
+        "[Topic: Health Insurance | Document: International Student Health Insurance Structured]\n\nMedical treatment in the U.S. is very expensive. There is no nationalized or universal healthcare that many international students are accustomed o back home. Instead, the U.S. relies on individuals to purchase their own private health insurance. Individuals who do not have health insurance are responsible for paying their medical expenses. The cost of health insurance is high, but the cost of medical treatment is more so. The average emergency room visit can cost of $1,000 without insurance.\nThis is the reason that Temple University requires all international students with F-1 or J-1 visa status maintain health insurance that meets certain minimum standards as determined by the U.S. Department of State . Please also note that while Temple requires insurance for all students in F-1 or J-1 status, the Department of States actually includes the maintenance of health insurance as a mandatory requirement in terms of maintaining your visa status.",
+        "[Topic: Health Insurance | Document: Student Health Insurance Structured]\n\nSection: International Students (F1 and J1 Visa Status)\nTemple University requires all international students with F1 or J1 visa status maintain health insurance that meets certain minimum standards as determined by the United States Department of State .\nThe minimum health insurance coverage as determined by the U.S. Department of State is as follows.\n- A maximum deductible of U.S. $500 per accident or illness\n- Payment of at least 75% of covered expense\n- Medical benefits of at least U.S. $100,000 per accident or illness\n- Repatriation benefits of at least U.S. $25,000 (A utomatic enrollment)\n- Medical evacuation benefits of at least U.S. $50,000 ( Automatic Enrollment )",
+        "[Topic: International Students | Document: General Student Information Structured]\n\nSection: Adding a dependent\nA dependent is defined as a spouse or child. A separate I-20 will be created for each dependent. There is no SEVIS fee for dependent I-20s.\nDependents’ Support Requirements: In addition to the expenses listed on the I-20 , you must provide additional financial documentation if you plan to bring your spouse and/or child(ren).\nYou must have an additional $4,000 for your spouse and $2,500 for each child, as well as health insurance coverage for them.\nPlease review the F‐1 and J‐1 Comparison as it also compares the status for dependents\n- Adding a dependent\n- Difference Between F-1 and J-1 status\nLife At Temple University",
+        "[Topic: Health Insurance | Document: J1 Health Insurance Requirements Structured]\n\nThe J regulations require all exchange visitors and their dependents to carry health insurance.\nYou may choose to sign up for insurance through Temple University or through an outside plan that meets the minimum insurance requirements.\nPlease review more detailed information about this requirement here .",
+        "[Topic: Health Insurance | Document: J1 Health Insurance Requirements Structured]\n\nSource:\nhttps://global.temple.edu/isss/student-resources/current-students/j-1-student/maintaining-legal-status/j-1-student-insurance-requirements"
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): The minimum health insurance coverage requires a maximum deductible of U.S. $500 per accident or illness. — The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State.",
+          "Claim 2 (SUPPORTED): The minimum health insurance coverage requires payment of at least 75% of covered expense. — The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State.",
+          "Claim 3 (SUPPORTED): The minimum health insurance coverage requires medical benefits of at least U.S. $100,000 per accident or illness. — The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State.",
+          "Claim 4 (SUPPORTED): The minimum health insurance coverage requires repatriation benefits of at least U.S. $25,000. — The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State.",
+          "Claim 5 (SUPPORTED): The minimum health insurance coverage requires medical evacuation benefits of at least U.S. $50,000. — The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "The minimum health insurance coverage requires a maximum deductible of U.S. $500 per accident or illness.",
+            "answer_quote": "Maximum deductible: U.S. $500",
+            "label": "SUPPORTED",
+            "evidence_quote": "- A maximum deductible of U.S. $500 per accident or illness",
+            "reason": "The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State.",
+            "quote_issues": []
+          },
+          {
+            "claim": "The minimum health insurance coverage requires payment of at least 75% of covered expense.",
+            "answer_quote": "Payment of at least 75% of covered expense",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Payment of at least 75% of covered expense",
+            "reason": "The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State.",
+            "quote_issues": []
+          },
+          {
+            "claim": "The minimum health insurance coverage requires medical benefits of at least U.S. $100,000 per accident or illness.",
+            "answer_quote": "Medical benefits of at least U.S. $100,000 per accident or illness",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Medical benefits of at least U.S. $100,000 per accident or illness",
+            "reason": "The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State.",
+            "quote_issues": []
+          },
+          {
+            "claim": "The minimum health insurance coverage requires repatriation benefits of at least U.S. $25,000.",
+            "answer_quote": "Repatriation benefits of at least U.S. $25,000",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Repatriation benefits of at least U.S. $25,000 (A utomatic enrollment)",
+            "reason": "The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State.",
+            "quote_issues": []
+          },
+          {
+            "claim": "The minimum health insurance coverage requires medical evacuation benefits of at least U.S. $50,000.",
+            "answer_quote": "Medical evacuation benefits of at least U.S. $50,000",
+            "label": "SUPPORTED",
+            "evidence_quote": "- Medical evacuation benefits of at least U.S. $50,000 ( Automatic Enrollment )",
+            "reason": "The evidence explicitly lists this exact requirement as the minimum standard determined by the U.S. Department of State.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "Health Insurance",
+      "question": "Can students with an HMO plan use Student Health Services for routine care?",
+      "student_id": null,
+      "answer": "HMO plan: Yes\nHMO plan: You must choose a non-Student Health Services primary care provider (PCP).\nHMO plan: You will also need to get approval from your PCP for any specialist, lab work, or X-ray referrals.",
+      "sources": [
+        "https://studenthealth.temple.edu/appointments/health-insurance",
+        "https://careers.temple.edu/hr-resources/our-functional-areas/benefits-administration/health-insurance-plans/student-health"
+      ],
+      "retrieved_documents": [
+        "[Topic: Health Insurance | Document: Student Health Services Insurance Structured]\n\nSection: Health Insurance Options\nSome students are covered under their parents’ insurance plan as long as they are full-time students under the age of 26. You should encourage your parents to keep you on their plan, even if they ask you to contribute to the expense.\nIf you are not from Philadelphia, you should check with your insurance company to see if they would cover medical expenses incurred in the Philadelphia area.\nYou should ask for a copy of your insurance card so that you can show it when you go for care.\nTemple offers university-sponsored health insurance plans. Please visit Human Resources or call 215-926-2270 for more information.\nIf you choose an HMO plan, you can still see Student Health Services for routine care. However, you will also need to choose a non-Student Health Services primary care provider (PCP). This provider will need to approve any specialist, lab work or X-ray referrals in order for your insurance to pay the associated costs.\nIf you cannot afford the student insurance offered by Temple University, there are other programs that provide low-cost insurance coverage to uninsured or unemployed people.\nSome community resources can help you understand what you may be eligible for, including the following.\n- Philadelphia Unemployment Project (215-557-0822)\n- Pennsylvania Department of Human Services (717-787-1870)\n- Philadelphia Department of Public Health",
+        "[Topic: Health Insurance | Document: Student Health Services Insurance Structured]\n\nSection: Health Insurance FAQ\nHealth insurance is a contract with an insurance company, which agrees to pay some or all of your medical bills based on your \"coverage,\" or the terms of your policy. In exchange, the insurer is paid a set amount of money—a \"premium\"—on a regular basis. Most Americans have private health insurance, either through their employer's group plan or through buying their own individual policy. Others are covered under public \"safety net\" programs such as Medicaid and Medicare.\nIt's no secret that healthcare is expensive today. The government says the cost to treat a broken leg can run $7,500 and an average three-day hospital stay can set you back $30,000. Without insurance, many Americans would be one health setback away from financial ruin. Regularly paying a set premium for health coverage assures that money will be available to defray the cost of everything from routine checkups to catastrophic medical bills.\nHMO stands for health maintenance organization. With an HMO plan you must choose a primary care physician (PCP) from a network of local healthcare providers who will refer you to in-network specialists or hospitals when necessary. All of your care is coordinated through that PCP. Currently at this time Student Health Services is not contracted with insurance companies and we are not eligible to be your Primary Care Physician (PCP).\nPPO stands for preferred provider organization. A PPO health insurance plan allows for more flexibility and more choices when it comes to your healthcare. A PPO plan offers a network of healthcare providers to choose from, and you have the freedom to receive care from any in or out of network doctor, specialist or hospital without a referral—even when you travel. Keep in mind, however, that your out of pocket medical costs are lower when you choose an in-network provider. This means you can schedule a specialist visit without needing referral.\nAll three are medical charges you must pay out of your own pocket, even if you have insurance. Your deductible is the initial amount you must pay each year for covered health services before your insurer will start to chip in. Plans may have separate individual and family deductibles and/or deductibles for separate services such as hospitalization. A copayment is a fixed amount you pay toward each medical service, such as $25 for a checkup. Coinsurance is a fixed percentage, rather than a flat amount, that you pay toward each service.\nDepending on your income, you may be eligible for lower-cost, subsidized coverage purchased through state health insurance exchanges. Or, you may qualify for free or low-cost coverage through Medicaid or the Children's Health Insurance Program, aka CHIP. Please visit the PA Department of Human Services website .",
+        "[Topic: Health Insurance | Document: Student Health Services Insurance Structured]\n\nAs of fall 2010, when you enroll at Temple University, you pay a University Services Fee each semester. This fee entitles you to use the services of Student Health Services.\nThe fee covers most of your routine and acute care visits. There are additional charges for point of care lab tests, medications, certain procedures and supplies.\nThe University Services Fee is not health insurance . Health insurance covers you for many of the services we do not provide. For example, if you need to go to the emergency room or see a specialist, you will need health insurance. Some insurance plans also have prescription coverage, which covers a portion of your medication costs.\nStudent Health Services does not charge you a copayment to see a healthcare provider . All of your visits are covered under the fee you pay in your tuition.",
+        "[Topic: Health Insurance | Document: Student Health Services Insurance Structured]\n\nSection: Medication\nIf you need medication and you have prescription coverage, your Student Health Services provider will send your prescription to the pharmacy of your choice. There is a CVS a few blocks off of Main Campus and SunRay Drugs.\nIf you need a medication and you are uninsured, or you do not want to use your health insurance due to confidentiality reasons, we have a dispensary in our office that has antibiotics, allergy medication and birth control. Your provider can go over the cost with you during your visit. We also have free packets of over-the-counter medications such as pain relievers, decongestants, cold and allergy medications.",
+        "[Topic: Health Insurance | Document: Student Health Insurance Plan Structured]\n\nSection: Returning Students\nIf you were enrolled in one of the university-sponsored plans during the Fall 2025, your insurance will automatically end on Aug. 31, 2026. You MUST enroll each academic year during the open enrollment period in order to continue your insurance. Refer to Classifications and Enrollment Information for additional information"
+      ],
+      "confidence": {
+        "level": "HIGH",
+        "reasons": [
+          "Claim 1 (SUPPORTED): Students with an HMO plan can use Student Health Services for routine care. — The evidence explicitly states that students with an HMO plan can see Student Health Services for routine care.",
+          "Claim 2 (SUPPORTED): Students with an HMO plan must choose a non-Student Health Services primary care provider (PCP). — The evidence explicitly states that students with an HMO plan must choose a PCP that is not Student Health Services.",
+          "Claim 3 (SUPPORTED): Students with an HMO plan need approval from their PCP for any specialist, lab work, or X-ray referrals. — The evidence states that the chosen PCP must approve specialist, lab work, or X-ray referrals for insurance payment."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "SUPPORTED",
+        "claims": [
+          {
+            "claim": "Students with an HMO plan can use Student Health Services for routine care.",
+            "answer_quote": "HMO plan: Yes",
+            "label": "SUPPORTED",
+            "evidence_quote": "If you choose an HMO plan, you can still see Student Health Services for routine care.",
+            "reason": "The evidence explicitly states that students with an HMO plan can see Student Health Services for routine care.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Students with an HMO plan must choose a non-Student Health Services primary care provider (PCP).",
+            "answer_quote": "HMO plan: You must choose a non-Student Health Services primary care provider (PCP).",
+            "label": "SUPPORTED",
+            "evidence_quote": "However, you will also need to choose a non-Student Health Services primary care provider (PCP).",
+            "reason": "The evidence explicitly states that students with an HMO plan must choose a PCP that is not Student Health Services.",
+            "quote_issues": []
+          },
+          {
+            "claim": "Students with an HMO plan need approval from their PCP for any specialist, lab work, or X-ray referrals.",
+            "answer_quote": "HMO plan: You will also need to get approval from your PCP for any specialist, lab work, or X-ray referrals.",
+            "label": "SUPPORTED",
+            "evidence_quote": "This provider will need to approve any specialist, lab work or X-ray referrals in order for your insurance to pay the associated costs.",
+            "reason": "The evidence states that the chosen PCP must approve specialist, lab work, or X-ray referrals for insurance payment.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": false
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "ISSS",
+      "question": "How many credits must an F-1 graduate student normally take during fall and spring to maintain full-time status?",
+      "student_id": null,
+      "answer": "An F-1 graduate student must normally take 6 credits during the fall and spring semesters to maintain full-time status.",
+      "sources": [
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/maintaining-legal-status",
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/maintaining-legal-status/part-time-enrollment",
+        "https://global.temple.edu/isss/student-resources/current-students/j-1-student/maintaining-legal-status",
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/f-1-employment-options"
+      ],
+      "retrieved_documents": [
+        "[Topic: International Students | Document: Maintaining F1 Status Structured]\n\nSection: Maintaining F-1 Status\nIt is critical that international students in F-1 Student Status maintain their legal status while in the United States. Please review the information below and to the links at the left regarding your status. Students must know and fully comply with the following:\n- Students must attend the college/university that USCIS has authorized them to attend (the school that issued your I-20).\n- Students must complete a full course of study (12 credits for undergraduate students; 9 credits or a full-time equivalent courseload for graduate students) during normal enrollment periods (fall and spring semester). Students who are not enrolled full-time, must receive authorization/permission from ISSS in advance. Students are not required to register during the summer. Graduate students on assistantship, fellowships, or externships may enroll in six (6) hours to meet requirement, as long as their department allows. Graduate students are encouraged to check with their department before they register for fewer than nine (9) semester hours for the fall or spring semester.\n- Online Courses: No more than the equivalent of one on-line/distance education class or 3 credits per session may count towards the \"full course of study\" requirement. An online or distance education course \"does not require the student's physical attendance for classes, examination or other purposes integral to completion of the class.\" You may take more than one on-line course, but that would require you to enroll for credits above what is counted as full-time. If students only need one course to complete their program of study, the course cannot be completed through online or distance education.\n- Students not permitted to withdraw from any classes without speaking with an international student advisor first, if the withdraw will cause the student to fall below full-time status. F-1 students must complete the Request for a Reduced Courseload\n- Students can request a Medical Reduced Course load if necessary. Please read more about that here .\n- Students must apply for an extension of their program of study prior to the expiration date on the Form I-20 if they cannot complete the program by that date. F-1 students must complete the Extending Certificate of Eligibility Form .\n- Students must obtain a new Form I-20 within 15 days of admission upon changing their academic program from one-degree level to another (e.g., from Bachelor's to Master's level) or one major/field of study to another (e.g., from Chemical Engineering to Physics).\n- Students need to request a new Form I-20 to reflect a change of major as soon as the change is approved by the university.\n- Students need to reques t a new Form I-20 to reflect any changes in funding within 15 days of the change.\n- Students are not permitted to work off-campus unless the student has in their possession written authorization to do so. This authorization will come from USCIS or ISSS, depending on the type of employment authorization the student was granted.\n- F-1 students are allowed to work on-campus up to 20 hours per week when school is in session. Students may only work over 20 hours/week during school breaks.\n- Students in F-1 status should never begin employment until they have received authorization to do so.\n- Students are required to maintain a valid passport at all times, unless exempt from passport requirements. Students should contact their U.S. Embassy or Consulate with questions regarding extending their passport.\n- Students need to complete an official immigration transfer whenever they change educational institutions.\n- Students should review the information here to request immigration documents for their F-2 dependents.\nIf you are an F-1 student and have questions regarding employment, study, etc. for your F-2 dependents (children or spouse), or if your children or spouse are living outside the U.S. and they would like to join you in the U.S. under F-2 dependent status please visit the Dependents page .\nThe Immigration & Nationality Act (INA § 265, 8 U.S.C. 1305) requires all nonimmigrants and permanent residents, including international students, scholars, and their families, to report to the federal government any changes of their residential address in the U.S. within 10 days of the change. ISSS uses your TUPortal “Living Address” to update the information in the Student and Exchange Visitor Information System (SEVIS) and to comply with this regulation on your behalf.\nPlease review your “Living Address” in TUPortal. If necessary, make updates using the instructions below, and ISSS will then update your SEVIS record with the current information.\nIf you are on OPT, STEM OPT or Academic Training, please email your new address to isss@temple.edu",
+        "[Topic: International Students | Document: Part Time Enrollment Structured]\n\nSection: Reduced Course Load Criteria:\n- Student has a medical conditio n that prohibits a full time course load, a condition which must be accompanied by medical documentation;\n- Student is completing final course requirements towards his/her degree that semester. Student may register for the amount of credits left to complete degree even if it is less than full-time. Note: If your final course(s) will be during a summer session, you must remain registered full-time in the prior spring semester.\n- If the F-1 student needs only one course to finish the program of study, it cannot be taken through online or distance education. Courses must have a physical presence requirement\n- If a student needs more than one class in the final term to complete the course of study, the student must still comply with the standard limit on distance/online education, which allows no more than one class/three credits to be counted towards the full course of study count. The “final term of study” rule does not allow a student to count more than one distance/online course towards the full course of study requirement.\n- Student is in the first semester of a degree program in the United States and needs time to adjust to the American classroom, the English language or intensive reading requirements. Student must remain registered for a minimum of six credit hours in these circumstances;\n- Student has been placed into a course for which they were not academically prepared.\nStudents in these situations must have their academic advisors complete and submit to this office the \"Request for a Reduced Course Load\" form. Such students are required to be registered full-time before they apply for a reduced course load. Submission of the form does not guarantee approval of the request.\nPlease note that financial restrictions are not a valid reason for part-time status. If you are experiencing a financial need due to unforeseen circumstances, you may be eligible for \" Employment due to urgent, unforeseen circumstances \" (this is a type of employment authorization that allows you to work anywhere off campus). Working may alleviate your financial strain but you will still be required to be a full-time student.",
+        "[Topic: International Students | Document: Part Time Enrollment Structured]\n\nSection: Full time Enrollment Requirements:\n- Undergraduate students are considered full-time when they are registered for a minimum of twelve credits.\n- Graduate students are considered full-time when they are registered for nine credits or a full-time equivalency courseload . There are times when a student can be registered for fewer than the required number of credits and still be considered to be maintaining her/his status both academically and for immigration purposes. In these cases, for academic and immigration purposes, an international student is considered full-time despite the fact that they are registered for less than full-time credits.\nIn the following cases, international students are automatically considered full time for immigration purposes:\n- Graduate student holds full-time Assistantship/Externship: To be designated full-time, a graduate student who holds an Assistantship that requires at least 20 hours of service per week must be enrolled in 6 credits during the fall and spring semesters.\n- Graduate student is at the thesis or dissertation research/writing stage. The student must be registered for a minimum of 1 credit. See the course list for those courses that meet this criteria.\n- Graduate student is in the final semester of his/her coursework and will advance to research stage next semester. Student must be in compliance with the Graduate School's \" Full-time Policy .\"\n- Graduate student has completed all coursework and is preparing for comps/prelims which student MUST pass before moving forward in degree program. Student must be in compliance with the Graduate School's \" Full-time Policy .\"\nIf this office cannot easily determine that a student meets one of these criteria, we will contact you and ask you to have your Academic Advisor complete the \" Reduced Course Load \" form.",
+        "[Topic: International Students | Document: Maintaining J1 Student Status Structured]\n\n- Students must attend the college/university that the U.S. Department of State has authorized them to attend (the school that issued your DS-2019). It is usually listed as \"primary site of activity\" on your DS-2019.\n- Students must complete a full course of study (9 credits for graduate students; 12 credits for undergraduates) during normal enrollment periods (fall and spring semester). Students who are not be enrolled full-time, must receive authorization/permission from ISSS in advance. They are not required to register during the summer. Graduate students on assistantship, fellowships, or externships may enroll in six (6) hours to meet requirement, as long as their department allows. Students are encouraged to check with their department before they register for fewer than nine (9) semester hours for the fall or spring semester.\n- Students are encouraged not to withdraw from any classes without speaking with an international student advisor first . J-1 students must complete the Request for a Reduced Course Load .\n- Students must apply for an extension of their program of study prior to the expiration date on your Form DS-2019 if they cannot complete the program by that date. J-1 students must complete the Extending Certificate of Eligibility Form .\n- Students must obtain a new Form DS-2019 within 15 days of admission upon changing their academic program from one degree level to another (e.g., from Bachelor's to Master's level), one school to another (e.g., from the School of Medicine to the School of Engineering), or one major/field of study to another (e.g., from Chemical Engineering to Physics).\n- Students need to request a new Form DS-2019 to reflect a change of major as soon as the change is approved by the university.\n- Students need to request a new Form DS-2019 to reflect any changes in funding within 15 days of the change.\n- Students are not permitted to work off-campus unless you have, in their possession, written authorization to do so. This authorization will come from ISSS. J-1 students are allowed to work on-campus up to 20 hours per week when school is in session.\n- Students in J-1 status should never begin employment until they have received authorization to do so. Information on types of employment available to students in J-1 status is available at http://www.temple.edu/isss/employment/index.htm\n- Students are required to maintain a valid passport at all times, unless exempt from passport requirements. Students should contact their U.S. Embassy or Consulate with questions regarding extending their passport.\n- Students need to complete an official immigration transfer whenever they change educational institutions.\n- Students should use the General Request Form to request immigration documents for their F2 dependents.\n- All non-immigrants must notify ISSS prior to traveling outside the U.S. so that the Form can be endorsed for travel or a new form can be issued, if required. The ISSS signature on the Form should have been received within twelve months of the person re-entering the U.S.\n- For example, if a person are re-entering the U.S. in August 15, 200X, the ISSS signature should be no older than August 16 of the previous year.\nAll nonimmigrants are required to report a change of address or name within 10 days of the event. Currently enrolled J-1 students do so by updating their address in TUPortal .\nStudents in J-1 status are required by the U.S. Department of State to carry health insurance for themselves and any dependents in the U.S. in J-2 status. This is not a Temple University policy, but a visa requirement. Please see General Information | Health Insurance: J Scholar and H-1B Employees | ISSS | Temple University\nPlease see more information here.\nAn exchange visitor who travels outside of the US after transferring J programs, or starting a new J program, needs a new J visa before returning to the United States under the sponsorship of the new program. The Foreign Affairs Manual directs consular officers that:\n- \"A J-1 or J-2 visa must be annotated to show the program number, program dates, and sponsor name of the alien's exchange program, as well as the SEVIS number of the individual\" and \"J-1 visas must be issued for the program dates listed on the Form DS-2019\" \"An exchange visitor must not use any single J visa for a program other than that specified on the annotation, even if that J visa has not yet expired.\"",
+        "[Topic: International Students | Document: F1 Student Employment Structured]\n\nSection: Types of Employment\n\"On-campus employment\" is a type of employment authorization that international students in F-1 status are automatically granted upon beginning their program of study and can continue doing until they complete their program of study. For examples of on-campus employment and how to apply, click here .\nIf at any point during your program you have lost your F-1 status, you are not eligible to resume on campus employment until you have regained F-1 status.\nOn-campus work is limited to 20 hours per week while school is in session . There are no exceptions to this rule. Such employment may be full-time (that is, more than 20 hours per week) during vacation periods for students who are eligible and intend to register for the subsequent academic term.\nIf you are enrolled in The Center for American Language and Culture , your employment cannot interfere with your class schedule. Any employment must take place outside of your class schedule.\nPlease note, if you do not yet have a Social Security Number (SSN), you will be required to apply for it once you are offered on-campus employment.\nWhen a student completes their program of study they are not eligible to work on-campus unless:\nStep 1: The student has a different type of employment authorization. In most cases, this will be “Optional Practical Training” (OPT) .\nStep 2: The student has been admitted to pursue a new degree at Temple University to start in the next available semester (Ex: Completing a Bachelor's degree in the Spring semester and beginning a Master's degree in the Fall semester).\nStep 3: The student is admitted to a different university, to begin the next available semester, and will transfer their F-1 SEVIS to the new university.\nPlease click here for information about off-campus employment.\nGenerally, unpaid volunteering or unpaid internships do not require an F-1 student to obtain work authorization. However, in some cases USCIS has questioned an individual's prior volunteer experience during the process of changing status from F-1 to another status (such as H-1b). This is something to be mindful of if you are considering doing unpaid volunteer work or unpaid internships. If the unpaid intership or volunteer work is fulfilling a requirement of your major degree at Temple University, we would encourage you to request Curricular Practical Training (CPT) .\nIn addition, laws other than immigration laws (such as labor laws) must also be considered. Labor laws govern what kinds of activities constitute \"employment\" for which minimum wages must be paid. A nonimmigrant who engages in an unpaid activity that would constitute \"employment\" under labor laws would be seen as having been \"employed.\" The \"employer\" in this case would risk having to pay fines and provide back pay under labor laws, as well as possible fines and IRCA/I-9 penalties. The nonimmigrant would risk his or her immigration status if he or she did not have appropriate work authorization to engage in that activity.\nThe principal federal labor law concerned with \"unpaid\" positions (there are state laws too) is the Fair Labor Standards Act (FLSA), which requires individuals performing work to be paid for their services. Please review the Department of Labor's Wage and Hour Division Fact Sheet and this site for more detailed information on what type of activity can be considered as volunteering or unpaid internships."
+      ],
+      "confidence": {
+        "level": "LOW",
+        "reasons": [
+          "Claim 1 (CONTRADICTED): An F-1 graduate student must normally take 6 credits during the fall and spring semesters to maintain full-time status. — The evidence explicitly states that graduate students must complete '9 credits or a full-time equivalent courseload' during normal enrollment periods. It further clarifies that while graduate students on assistantships may enroll in six (6) hours, this is an exception for those specific roles, not the general requirement for all F-1 graduate students. The claim contradicts the standard requirement of 9 credits found in multiple evidence chunks.",
+          "Evidence was reduced due to length; omitted context was not verified."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "CONTRADICTED",
+        "claims": [
+          {
+            "claim": "An F-1 graduate student must normally take 6 credits during the fall and spring semesters to maintain full-time status.",
+            "answer_quote": "An F-1 graduate student must normally take 6 credits during the fall and spring semesters to maintain full-time status.",
+            "label": "CONTRADICTED",
+            "evidence_quote": "Students must know and fully comply with the following:\n- Students must attend the college/university that USCIS has authorized them to attend (the school that issued your I-20).",
+            "reason": "The evidence explicitly states that graduate students must complete '9 credits or a full-time equivalent courseload' during normal enrollment periods. It further clarifies that while graduate students on assistantships may enroll in six (6) hours, this is an exception for those specific roles, not the general requirement for all F-1 graduate students. The claim contradicts the standard requirement of 9 credits found in multiple evidence chunks.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": true
+      },
+      "status": "EVALUATED"
+    },
+    {
+      "category": "ISSS",
+      "question": "How many hours per week may an F-1 student work on campus while school is in session?",
+      "student_id": null,
+      "answer": "According to the provided text, an F-1 student may work part-time on campus while school is in session, with a minimum of 20 hours per week.",
+      "sources": [
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/f-1-employment-options",
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/maintaining-legal-status",
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/maintaining-legal-status/part-time-enrollment",
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/f-1-employment-options/optional-practical-training-opt/optional-practical-training-frequently-asked-questions",
+        "https://global.temple.edu/isss/student-resources/current-students/f-1-student/f-1-employment-options/optional-practical-training-opt/post-completion-opt"
+      ],
+      "retrieved_documents": [
+        "[Topic: International Students | Document: F1 Student Employment Structured]\n\nSection: Types of Employment\n\"On-campus employment\" is a type of employment authorization that international students in F-1 status are automatically granted upon beginning their program of study and can continue doing until they complete their program of study. For examples of on-campus employment and how to apply, click here .\nIf at any point during your program you have lost your F-1 status, you are not eligible to resume on campus employment until you have regained F-1 status.\nOn-campus work is limited to 20 hours per week while school is in session . There are no exceptions to this rule. Such employment may be full-time (that is, more than 20 hours per week) during vacation periods for students who are eligible and intend to register for the subsequent academic term.\nIf you are enrolled in The Center for American Language and Culture , your employment cannot interfere with your class schedule. Any employment must take place outside of your class schedule.\nPlease note, if you do not yet have a Social Security Number (SSN), you will be required to apply for it once you are offered on-campus employment.\nWhen a student completes their program of study they are not eligible to work on-campus unless:\nStep 1: The student has a different type of employment authorization. In most cases, this will be “Optional Practical Training” (OPT) .\nStep 2: The student has been admitted to pursue a new degree at Temple University to start in the next available semester (Ex: Completing a Bachelor's degree in the Spring semester and beginning a Master's degree in the Fall semester).\nStep 3: The student is admitted to a different university, to begin the next available semester, and will transfer their F-1 SEVIS to the new university.\nPlease click here for information about off-campus employment.\nGenerally, unpaid volunteering or unpaid internships do not require an F-1 student to obtain work authorization. However, in some cases USCIS has questioned an individual's prior volunteer experience during the process of changing status from F-1 to another status (such as H-1b). This is something to be mindful of if you are considering doing unpaid volunteer work or unpaid internships. If the unpaid intership or volunteer work is fulfilling a requirement of your major degree at Temple University, we would encourage you to request Curricular Practical Training (CPT) .\nIn addition, laws other than immigration laws (such as labor laws) must also be considered. Labor laws govern what kinds of activities constitute \"employment\" for which minimum wages must be paid. A nonimmigrant who engages in an unpaid activity that would constitute \"employment\" under labor laws would be seen as having been \"employed.\" The \"employer\" in this case would risk having to pay fines and provide back pay under labor laws, as well as possible fines and IRCA/I-9 penalties. The nonimmigrant would risk his or her immigration status if he or she did not have appropriate work authorization to engage in that activity.\nThe principal federal labor law concerned with \"unpaid\" positions (there are state laws too) is the Fair Labor Standards Act (FLSA), which requires individuals performing work to be paid for their services. Please review the Department of Labor's Wage and Hour Division Fact Sheet and this site for more detailed information on what type of activity can be considered as volunteering or unpaid internships.",
+        "[Topic: International Students | Document: Maintaining F1 Status Structured]\n\nSection: Maintaining F-1 Status\nIt is critical that international students in F-1 Student Status maintain their legal status while in the United States. Please review the information below and to the links at the left regarding your status. Students must know and fully comply with the following:\n- Students must attend the college/university that USCIS has authorized them to attend (the school that issued your I-20).\n- Students must complete a full course of study (12 credits for undergraduate students; 9 credits or a full-time equivalent courseload for graduate students) during normal enrollment periods (fall and spring semester). Students who are not enrolled full-time, must receive authorization/permission from ISSS in advance. Students are not required to register during the summer. Graduate students on assistantship, fellowships, or externships may enroll in six (6) hours to meet requirement, as long as their department allows. Graduate students are encouraged to check with their department before they register for fewer than nine (9) semester hours for the fall or spring semester.\n- Online Courses: No more than the equivalent of one on-line/distance education class or 3 credits per session may count towards the \"full course of study\" requirement. An online or distance education course \"does not require the student's physical attendance for classes, examination or other purposes integral to completion of the class.\" You may take more than one on-line course, but that would require you to enroll for credits above what is counted as full-time. If students only need one course to complete their program of study, the course cannot be completed through online or distance education.\n- Students not permitted to withdraw from any classes without speaking with an international student advisor first, if the withdraw will cause the student to fall below full-time status. F-1 students must complete the Request for a Reduced Courseload\n- Students can request a Medical Reduced Course load if necessary. Please read more about that here .\n- Students must apply for an extension of their program of study prior to the expiration date on the Form I-20 if they cannot complete the program by that date. F-1 students must complete the Extending Certificate of Eligibility Form .\n- Students must obtain a new Form I-20 within 15 days of admission upon changing their academic program from one-degree level to another (e.g., from Bachelor's to Master's level) or one major/field of study to another (e.g., from Chemical Engineering to Physics).\n- Students need to request a new Form I-20 to reflect a change of major as soon as the change is approved by the university.\n- Students need to reques t a new Form I-20 to reflect any changes in funding within 15 days of the change.\n- Students are not permitted to work off-campus unless the student has in their possession written authorization to do so. This authorization will come from USCIS or ISSS, depending on the type of employment authorization the student was granted.\n- F-1 students are allowed to work on-campus up to 20 hours per week when school is in session. Students may only work over 20 hours/week during school breaks.\n- Students in F-1 status should never begin employment until they have received authorization to do so.\n- Students are required to maintain a valid passport at all times, unless exempt from passport requirements. Students should contact their U.S. Embassy or Consulate with questions regarding extending their passport.\n- Students need to complete an official immigration transfer whenever they change educational institutions.\n- Students should review the information here to request immigration documents for their F-2 dependents.\nIf you are an F-1 student and have questions regarding employment, study, etc. for your F-2 dependents (children or spouse), or if your children or spouse are living outside the U.S. and they would like to join you in the U.S. under F-2 dependent status please visit the Dependents page .\nThe Immigration & Nationality Act (INA § 265, 8 U.S.C. 1305) requires all nonimmigrants and permanent residents, including international students, scholars, and their families, to report to the federal government any changes of their residential address in the U.S. within 10 days of the change. ISSS uses your TUPortal “Living Address” to update the information in the Student and Exchange Visitor Information System (SEVIS) and to comply with this regulation on your behalf.\nPlease review your “Living Address” in TUPortal. If necessary, make updates using the instructions below, and ISSS will then update your SEVIS record with the current information.\nIf you are on OPT, STEM OPT or Academic Training, please email your new address to isss@temple.edu",
+        "[Topic: International Students | Document: Part Time Enrollment Structured]\n\nSection: Reduced Course Load Criteria:\n- Student has a medical conditio n that prohibits a full time course load, a condition which must be accompanied by medical documentation;\n- Student is completing final course requirements towards his/her degree that semester. Student may register for the amount of credits left to complete degree even if it is less than full-time. Note: If your final course(s) will be during a summer session, you must remain registered full-time in the prior spring semester.\n- If the F-1 student needs only one course to finish the program of study, it cannot be taken through online or distance education. Courses must have a physical presence requirement\n- If a student needs more than one class in the final term to complete the course of study, the student must still comply with the standard limit on distance/online education, which allows no more than one class/three credits to be counted towards the full course of study count. The “final term of study” rule does not allow a student to count more than one distance/online course towards the full course of study requirement.\n- Student is in the first semester of a degree program in the United States and needs time to adjust to the American classroom, the English language or intensive reading requirements. Student must remain registered for a minimum of six credit hours in these circumstances;\n- Student has been placed into a course for which they were not academically prepared.\nStudents in these situations must have their academic advisors complete and submit to this office the \"Request for a Reduced Course Load\" form. Such students are required to be registered full-time before they apply for a reduced course load. Submission of the form does not guarantee approval of the request.\nPlease note that financial restrictions are not a valid reason for part-time status. If you are experiencing a financial need due to unforeseen circumstances, you may be eligible for \" Employment due to urgent, unforeseen circumstances \" (this is a type of employment authorization that allows you to work anywhere off campus). Working may alleviate your financial strain but you will still be required to be a full-time student.",
+        "[Topic: International Students | Document: Opt Faq Structured]\n\nSection: Optional Practical Training FAQ\nOptional Practical Training is a type of employment authorization that you can apply for to obtain training that is directly related to an F-1 student’s major area of study. It is intended to provide students with up to 12 months practical experience in their field of study during or upon completion of a degree program. When you apply for OPT, you are applying for an Employment Authorization Document (EAD) issued by United States Citizenship and Immigration Services (USCIS).\nPre-Completion OPT is employment authorization granted before a student completes her/his academic program. Students with approved Pre-Completion OPT may work up to 20 hours per week while school is in session or up to full-time when school is not in session. Any period of time authorized for Pre-Completion OPT is deducted from the total 12 months allowed. If you request part-time Pre-Completion OPT (20 hours or less/week) then it is deducted from the total 12 months allowed by half. For example, if you request 4 months of part-time Pre-Completion OPT, you will have used 2 months of the 12 months allowed\nPost-Completion OPT is OPT employment authorization granted after the student’s program end date.\nyou are eligible to apply for STEM if you are currently on a period of post completion OPT and you are majoring in a Science, Technology, Engineering or Mathematics field, are on a period of post completion OPT, and employed with an employer who is enrolled in the E-verify program. Note: Temple University is not enrolled in the E-verify program.\nAn application for OPT must include a Form I-20 with the OPT recommendation, issued and signed by the International Student Advisor. You must receive the I-20 from ISSS before you can submit the application to USCIS .\nNo, the ISSS does not schedule appointments for OPT. It is recommended that you attend an OPT session if you have any questions. If you can’t attend the session, you are welcome to come in during walk-in hours or schedule an appointment to discuss OPT but in order to have the OPT recommended, you must submit the online request form to our office.\nAn F-1 student who has attended an SEVP-certified college, university, conservatory, or seminary on a full-time basis for at least one academic year may be authorized for up to 12 months of OPT per program level.\nA student may file for Pre-Completion OPT up to 90 days before he or she completes a full academic year. A student may file for Pre-Completion OPT up to 90 days before the requested OPT start date.\nA student may file the request for Post-Completion OPT no more than 90 days prior to the student’s program end date.\nA student may file the request for STEM Extension OPT no more than 90 days prior to the student’s post-completion end date.\nThere is no deadline for applying for Pre-Completion OPT, but USCIS may take 1-5 months for processing OPT. If you wait too long to apply for it, you will not get the authorization by the time your internship is supposed to start. We suggest you check the processing time on the USCIS website: https://egov.uscis.gov/processing-times/ (select “Form I-765” and “Potomac Service Center” from the drop-down menus).\nF-1 students may apply for Post-Completion OPT up to 90 days before their program end date and up to 60 days after their program end date. The application must be properly filed with the correct USCIS Service Center. In addition, the application must be properly filed within 30 days of the date the student’s DSO recommends OPT in SEVIS (the date the OPT I-20 is issued). Please be aware, since our office has a review process before you mail the application to USCIS you may submit the application slightly earlier than 90 days before you meet degree requirements (maybe 3 and a half months before).\nF-1 students may apply for STEM Extension OPT up to 90 days before their Post-Completion OPT end date. Once their Post-Completion OPT ends, they are no longer eligible for the extension. The application must be properly filed with the correct USCIS Service Center. In addition, the application must be properly filed within 60 days of the date the student’s DSO recommends OPT in SEVIS (the date the OPT I-20 is issued). Please be aware, since our office has a review process before you mail the application to USCIS you may submit the application slightly earlier than 90 days before you meet degree requirements (maybe 3 and a half months before).\nYes, there are two types of extensions.\n1. STEM Extensions: Science, Technology, Engineering, Mathematics\nIndividuals who receive a bachelor’s, Master’s or Doctoral degree in approved STEM fields are eligible for an additional 24-month extension. (The currently approved STEM fields are listed at http://www.ice.gov/sevis/stemlist.htm .) The 24-month extension can be requested after the initial twelve-month period is approved and should be applied for no later than 90 days before the expiration date of the authorized period. That is, you cannot request the extension with the initial application.\nYou are eligible to apply for the STEM Extension only if your employer is enrolled in the E-verify program. If you are not sure if your employer is enrolled in the E-verify program, ask your employer; our office does not have access to a list of E-verify employers.\n2. “Cap-Gap” Extensions: This is for students on an approved period of OPT while an H-1B petition was filed by a cap-subject employer. The H-1B petition must have been selected (receipted) for processing by USCIS when the OPT was valid in order to be eligible for this type of extension.\nUnder a federal regulation published on April 8, 2008, a student currently on OPT who is the beneficiary of a timely-filed H-1B petition that requests an employment start date of October 1 of the following fiscal year will have his or her duration of status and OPT employment authorization extended to that date.\nShould the pending H-1B petition ultimately be denied, the student will have a sixty day grace period from the notification date of the denial to depart the United States, obtain admission to a new F-1 SEVIS-approved school, or file an application for a change of status.\nISSS will take 5-7 business days to review OPT application and to process I-20. USCIS will take 2-3 months (occasionally 4-5 months) to process the EAD. We suggest you check the processing time on their website: https://egov.uscis.gov/processing-times/ (select “Form I-765” and “Potomac Service Center” from the drop-down menus).\nNo, you do not need to have a job offer to be eligible for OPT. You are allowed to look for jobs while the OPT is in processing by USCIS. Please be aware, if you apply for Pre-Completion OPT and it is approved by USCIS, that time is considered “used” even if you do not find a job or work during the approval period.\nNo, the visa stamp in your passport must only be valid for the purpose of entering the U.S. if you travel, it is not the same as your F-1 status. As long as you hold valid F-1 status in the U.S., the visa stamp does not need to be valid and you are eligible to apply for OPT. If your visa is expiring and you need to leave and come back to the U.S., you must plan to renew it at a U.S. embassy outside the U.S. before returning.\nYes, your passport must be valid at all times while in the U.S. Your passport must be valid for at least 6 months from the date you file your OPT application to USCIS. If you are planning to apply for OPT but your passport is expiring soon you must apply to renew it immediately.\n1. You submit an application for OPT to our office for review.\n- You first must gather the required OPT application documents. You will submit the application documents for review (click here for pre- and post- OPT or here for the STEM extension). Please see the list of required documents under each OPT type at the links to the left. In the online OPT application for pre- and post-completion OPT you will be asked to provide contact information of your academic advisor. Once you submit your online request, your academic advisor will receive an e-mail to complete their form (to verify your program information). We cannot begin reviewing your request until your academic advisor completes their form.\n2. Your OPT application will be reviewed by an ISSS advisor and a new I-20 will be issued including a recommendation for OPT. This review and I-20 process takes approximately 5 to 7 business days. You will be e-mailed by the ISSS advisor when the I-20 has been issued and we will send you an e-mail with instructions for the next steps.\n3. After you receive the OPT I-20, you will review and sign it. Then you will submit the OPT I-20 along with the OPT application documents to USCIS.\n4. USCIS processing times vary (sometimes up to 5 months). We suggest you check the processing time on their website: https://egov.uscis.gov/processing-times/ (select “Form I-765” and “Potomac Service Center” from the drop-down menus).\n5. Once USCIS approves your OPT application, they will send you an EAD (Employment Authorization Document) card in the mail. Once you have your EAD and you are within the approved OPT period, you may begin working.\nNo. The regulatory provisions differentiate between pre-and Post-Completion OPT in the application process and in the requirements for maintaining employment. USCIS sees them as two separate applications and each one must be filed separately, including separate fees.\nStudents should apply for Pre-Completion OPT for the duration of internship/employment offer.\nYou will select the Post-Completion OPT start date when you are preparing the OPT application documents, it must be any day within 60 days after completing your program, not to exceed 14 months after you complete your program. Students cannot have a requested start date that is more than 60 days past the student’s program end date. Your academic advisor will determine your program end date. It is not your graduation date.\nSTEM Extension OPT has to start the day after Post-completion end date and has to end 24 months from that date.\nCompletion of program refers to the date that you finish everything that you need to do to finish your program, such as defend your thesis/dissertation and take your final exams.\nYour graduation ceremony date is the day that you walk down the aisle and receive your diploma. The graduation ceremony date does not concern USCIS; the important date is your degree completion date . All students meet their degree requirements at some point. Many students never attend their graduation ceremony, or they may choose to attend a graduation ceremony that is months after they meet degree requirements.\n- PhD Students: Your program end date may be slightly flexible. This means you may select your dissertation defense date as your program completion OR if you have an assistantship from Temple University you may select the last day of your Graduating Semester/Session. If you have an assistantship you must complete your employment by the end of the final semester/session. You must be registered in your final semester/session. If for some reason you do not complete degree requirements by the program completion date on your OPT I-20, you may complete your degree after this date as long as you get your diploma before the expiration of Post-Completion OPT.\nThe requested end date cannot be more than 12 months after the requested start date. The end date may be sooner if the student has less than 12 months of OPT left at the current degree level or the student wishes to retain a period of OPT for pre-or Post-Completion OPT for another degree at the same academic level.\nThe start date will be the requested start date or the date of approval, whichever is later. (A start date more than 60 days after the program end date is treated as a request to start on the 60th day after the program end date.)\nThe end date will be the earliest of:\n- The requested end date\n- The date on which the student’s remaining allotment of OPT expires – for example, a student who previously used three months of full-time Pre-Completion OPT – will have only nine months of OPT time remaining.\n- 14 months after the student’s program-end date. Students whose EADs are approved more than 60 days after the program end date, though, a full 12 months cannot fit into the 14-month window. In that case, the OPT period will be truncated, and the student will lose practical training time\nYou are allowed 12 months of OPT per higher level of study. For example, if you complete a Bachelor's degree, you'll have 12 months and you would need to complete a Master's degree before being eligible for another 12 months.\nIf you have a STEM degree, you may extend the 12 months of OPT up to 2 times. For example, if you complete a STEM Bachelor's degree and are granted the 12 months of OPT for that degree level, you can apply to extend that OPT for 2 years. Then, if you complete a STEM Master's degree and granted the 12 months of OPT for that degree level, you can apply to extend that OPT for 2 years (this would be your second and final STEM extension).\nThe student should contact his or her DSO immediately for guidance.\n- If the employment authorization application has not been adjudicated by USCIS, the student may withdraw the application by notifying the Service Center where the application was filed. The DSO should also withdraw the recommendation for OPT in SEVIS. There will be no refund of the fee.\n- If the employment authorization application has already been approved, the DSO should extend the student’s program end date to the appropriate date. The student may work part time while enrolled in courses to complete the requirements for his or her program and full-time during breaks and vacations. After successful completion of all the program requirements, the student may work full time.\n- However, even though the student’s program end date was extended, because the OPT was granted as Post-Completion OPT; the student is subject to the 90-day limitation on unemployment.\nAny OPT authorization ends on the transfer release date for a student who requests a transfer to another SEVP-certified school or a change of level to continue at the same school.\nYou are legally present during that time and you are in F1 status. If you file OPT before the end of your 60-day grace period, but it is still processing beyond your 60-day grace period you are permitted to stay in the U.S. until the application is processed.\nThere is no change in visa clasification. You will still be in F-1 student status and be subject to all requirements for individuals in that status.\nNo, if you leave the U. S. after you complete your studies and before you have applied for OPT, you are no longer eligible to apply. You must apply before you leave the United States and no later than 60 days after you meet degree requirements.\nStudents must stop working as a “student worker” on the program completion date. If you have been offered a full-time position at the University, you may begin such employment after you receive the EAC and the validity dates are in effect.\nSome employers may wish to hire you as an \"independent contractor\" or \"outside consultant\" (in which the employer should not withhold tax or ask you to fill out an I-9 form); however, this office generally recommends that you not accept such employment unless you have your own consulting practice. If you have questions about this, you should consult with a qualified labor or immigration attorney.\nYou can begin employment when the application is approved, you have your card AND the start date you requested has been reached. If you ask for a later date and the card comes early, you can’t start working until you reach the start date on the EAD card.\nIf you have applied for Pre-Completion OPT, there is no negative effect of having applied for OPT and not found employment EXCEPT that any time you are authorized for is deducted from the twelve month period whether you work or not.\nUnder Post-Completion OPT, you receive a 90 day allotment to be unemployed. When you receive the STEM Extension, you receive an additional 60 days allotment to be unemployed giving you a total of 150 days of unemployment during your entire OPT time.\nYes, the 60-day period of time is given to F-1 students after the completion of a program of study or an authorized period of Post-Completion OPT, thereby allowing the student time to prepare for departure from the United States, apply for a transfer to another SEVP-certified school, request a change of level to continue at the current school, or take steps to otherwise maintain legal status. After STEM Extension ends, students also will have 60 day grace period.\nEach day during the period when OPT authorization begins and ends that the student does not have qualifying employment counts as a day of unemployment. You are not allowed to be unemployed for more than 90 days on post-completion OPT and 150 days on post-completion and the STEM extension combined.\nStudents may be denied future immigration benefits that rely on the student’s valid F-1 status if DHS determines that the student exceeded the limitations on unemployment\nAdditionally, ICE/SEVP may examine SEVIS data for an individual, a selected group, or all students on Post-Completion OPT and terminate a student’s record if it fails to show the student maintained the proper period of employment. In such cases, the student will be given an opportunity to show that he or she complied with all OPT requirements, including maintaining employment.\nStudents granted a 24-month STEM OPT extension may not accrue an aggregate of more than 150 days of unemployment during the total OPT period comprising any Post-Completion OPT carried out under the initial Post-Completion OPT authorization and the subsequent 24-month extension period.\nSEVP recommends that students maintain evidence for each job of the position held, proof of the duration of that position, the job title, contact information for the student’s supervisor or manager, and a description of the work.\nIf it is not clear from the job description that the work is related to the student’s degree, SEVP highly recommends that the student obtain a signed letter from the employer’s hiring official, supervisor, or manager stating how the student’s degree is related to the work performed.\nOnce USCIS approves your OPT you will know your OPT start date. On or around your OPT start date, SEVP will automatically send you an e-mail with instructions to set up your SEVP Portal account. You can log-in to the SEVP Portal account and update your employment information and contact information any time it changes during the OPT period. If you have been granted the 2-year STEM Extension, you will no longer be able to report your employment in the SEVP Portal, our office will do this for you. You will submit the STEM OPT reporting form to our office when you are working on the STEM OPT extension.\nIf you are a Temple alum, your account will automatically renew for one year after graduating. Thereafter, your account will automatically renew each time you reset your password as automatically requested by Temple Information Technology Services.\nStudents who are not currently enrolled, can access their TUmail accounts for 90 days after the end of a semester. Upon registering for classes again, their account will automatically reopen.\nMore information about keeping your email access after graduation is available at the alumni website .\nEAD stands for “employment authorization document”. You will receive an EAD card when USCIS approves your OPT. The EAD card will be mailed to you by USCIS. This card is proof of your authorization to work that you can show your future employer.\nThe option to expedite your OPT application is now available. As of April 2023, the fee is $1,500.\nPremium processing provides expedited processing on Form I-765 for an additional governmental fee. In exchange for the additional fee, USCIS guarantees that it will take some adjudicative action (approval, denial, request for evidence, notice of intent to deny) within 30 calendar days.\nIf the application requires the submission of additional evidence or a response to a notice of intent to deny, the 30 day premium processing time period will stop and reset. A new premium processing time period will begin when USCIS receives a response to the request for evidence or notice of intent to deny.\nHow do I request premium processing?\nYou may submit the form (Form I-907) online through your USCIS online account or by paper, along with the Form I-765. The fee for the Form I-907 is an entirely different fee from the I-765 fee. If submitting the petition by mail, you need to send in two separate payments – one for the I-765 and one for the I-907. If submitting the petition online, follow the payment instructions there.\nRemember – you must receive your endorsed OPT I-20, or STEM OPT I-20 from OIS before you submit Form I-765 and Form I-907 to USCIS.",
+        "[Topic: International Students | Document: Post Completion Opt Structured]\n\nPost-completion OPT occurs after an F-1 student completes their program of study. The purpose of post-completion OPT is for an F-1 student to gain practical training (as employment/internship) in their major field of study.\nA student can use up to 12 months of post-completion OPT ( with the option of a 2-year extension if the student has a STEM degree ) per degree level. If a student has used any of the 12 months of OPT during their program ( pre-completion OPT ) this will be deducted from the overall 12 months allowed for post-completion OPT.\nAlthough post-completion OPT is always issued on a full-time basis, a student is only required to work a minimum of 20 hours per/week to maintain status while on OPT. Students are also allowed to be unemployed for up to 90 days during the approved post-completion OPT period.\nIf you finish your program and depart the U.S. without applying for post completion OPT, you will lose the opportunity to do so. When you meet degree requirements, you must apply for OPT before you travel outside the U.S.\nOptional Practical Training requires you to submit form I-765 to the USCIS. You can submit the form online or you can submit a paper application. Both applications require the same documentation, which you will find on this page below. Regardless of how you submit the application for post completion OPT, do not do so without first obtaining a new I-20 generated by ISSS . The new I-20 will have a recommendation for Optional Practical training. USCIS will not be able to process your application for Optional Practical Training without the updated I-20. Use the link below to apply to ISSS for the I-20 with the Optional Practical Training recommendation.\nBe sure you have requested a new I-20 from ISSS that has the recommendation for OPT . Your application will be denied by USCIS unless you have the updated I-20.\n- Application for an I-20 with OPT recommendation\n- Students are eligible to apply for post-completion OPT up to 90 days before they complete their program, through 60 days after (a 5 month application window). Students can apply to start their post-completion OPT as early as the day after they complete their program and as late as 60 days after their program ends (students can choose any start date in between the 60-day grace period after their program ends).\n- Students must have completed at least one academic year in their program to be eligible for post-completion OPT (meaning your program must be a minimum of two semesters to be eligible). If you are an exchange student, you must have completed two semesters at Temple University to be eligible.\n- Time spent studying full-time in a status other than F-1: an F-1 student need not have been specifically in F-1 status while studying, provided he or she was lawfully enrolled as a full-time student at a service-approved school in another nonimmigrant status that does not prohibit full-time study (such as H-4). You must be in F-1 status at the time you submit your applicaion for OPT to the USCIS.\n- You must be in valid F-1 status to be eligible to apply.\n- You must have a valid passport to apply. Your passport should be valid for at least 6 months at the time of applying, if your passport will be expiring soon, you should apply to renew it as soon as possible.\nISSS advisors provide OPT information sessions throughout the Fall and Spring semesters for students and staff. If you are interested in attending a zoom or in-person OPT information session, you must sign up for the session through Canvas. To register for a session, please take the following steps:\n- Log into canvas.temple.edu and click on “Courses” on the left side.\n- You should see a course called \"International Student and Scholar Services\". If you don't see the course send an email to .\n- Once in the ISSS Course, click on “View Course Calendar” on the right.\n- Click “Find Appointment” under “Appointments” on the right.\n- Click on the session you are interested in signing up for and then “reserve” at the bottom of the pop-up window.\nIf there aren't any sessions currently available on our canvas calendar or you are not able to attend at the scheduled times, you may view a previously recorded zoom session by clicking here.\n1. There is a list of documents you are required to gather for the OPT application. To see the list of required documents, please see the section below.\n2. You will submit copies of these documents to the online OPT application for our office for review. You also will be asked to provide the contact information of your academic advisor in the online OPT request form. Once you submit your form, your academic advisor will receive an e-mail to complete their form. Their form will ask basic questions about your academic program. We cannot process your OPT application until your academic advisor completes their form. It is your responsibility to ensure your academic advisor is aware they will need to complete this form.\n3. Our office will review the documents and issue you a new I-20 for the OPT application to USCIS. This process takes 5-7 business days.\n4. You will receive an e-mail from the ISSS advisor that has processed your OPT I-20 with instructions for the next steps.\n5. You will file the OPT application documents along with the new OPT I-20 to USCIS.\n6. USCIS will receipt your application within 2 to 4 weeks. You will receive a receipt notice in the mail with a case number.\n7. USCIS will process your application in approximately 1-5 months (processing times vary), you can check the status of your application online and see average processing times online here (choose I765 under form type and Potomac Service Center until field office).\n8. Once USICS approves your application, you will receive an approval notice and an EAD (employment authorization document) card in the mail. The EAD is your proof of work authorization for your future employer.\nFind tips from the US Department of Homeland Security on how to avoid I-765 delays here .\nBelow is a list of the required documents you will need for your OPT application. Please prepare these documents first, then you will upload copies of these documents online for our office to review:\n- Form I‐765: The pdf form is available at https://www.uscis.gov/i-765 . Do not click the \"file online\" button! Make sure you download and complete the pdf version of the form (scroll down towards the bottom of the page under the Forms and Document Downloads section to download the pdf). We will review the pdf version of the form to make sure all responses are entered correctly. After we issue the OPT I-20, you can then choose to file online with USCIS, you will not need the pdf version of the I-765 form for the online application. DO NOT FILE YOUR OPT APPLICATION TO USCIS ONLINE UNTIL OUR OFFICE HAS ISSUED YOU A NEW OPT I20. You can watch the tutorial on how to file the I-765 here For the eligibility category question on the I-765, it is (c)(3)(B) for post-completion OPT.\n- Form G-1145: See Form G-1145, E-Notification of Application/Petition Acceptance (this form is optional but recommended) *Only needed if filing to USCIS by mail\n- If you have been granted CPT before, you must provide a copy of your CPT I-20(s).\n- If you have been granted OPT before, you must provide a copy of the OPT I-20 and EAD card issued to you by USCIS for this authorization\n- Application fee (currently $470.00) If you are filing to USCIS by mail, you may pay the fee with a money order, personal check, cashier’s check, or credit card using Form G-1450, Authorization for Credit Card Transactions. If you pay by check, you must make your check payable to the U.S. Department of Homeland Security. Make sure the date on the check is written as “Month/Day/Year”.\n- A file of a color passport-style photograph of yourself taken recently: For the criteria of the photo, please see: https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html If you are filing to USCIS by mail, you will need two of the passport photos printed, 2 inches x 2 inches in size.\n- A copy of your most recent Form I‐94 (Can be found online: https://i94.cbp.dhs.gov/I94/#/home#section )\n- Copy of your unexpired passport photo and passport validity page(s). The passport must be valid. If your passport will be expiring less than 6 months from now, you must apply to renew it.\nWhen you apply for post-completion OPT, you will need to inform our office the start and end date you would like to request for your OPT. You can choose any start date that is within 60 days after your program completion date.\nYou must verify your program completion date with your academic advisor before you apply. Your program completion date is not the same as your graduation ceremony date. For most students this will be the date of your last final exam, paper submission, presentation, dissertation submission or defense, class attendance, or the last day of the semester. For example, you are an undergraduate student and your last Final exam is May 6th. This means you can select any OPT start date between May 7th and July 5th.\nIf you don't apply for OPT early and/or USCIS takes longer to process your OPT application than the start date you requested USCIS will most likely change the start date to when they actually process the application. However, they do not change the end date you requested so you may lose OPT time (the authorization will be less than 12 months).\nNote for PhD Students: Your academic advisor may select your dissertation defense date during your final semester as your program completion OR if you have an assistantship from Temple University you may select the last day of your Graduating Semester/Session. If you have an assistantship, you must complete your employment by the end of the final semester/session. You must be registered in your final semester/session. If for some reason you do not complete degree requirements by the program completion date on your OPT I-20, you may complete your degree after this date as long as you get your diploma before the expiration of post-completion OPT.\nIf you haven't used any of your 12 months of OPT during your program, the end date can be 12 months after the start date you pick. You cannot extend your post-completion OPT if you don't select the full 12 months. OPT can only be extended for a period of 2 years if you have earned a STEM degree in the U.S . Please also be advised, you cannot change your requested OPT dates after you submit the application to USCIS.\nOPT Applicants should expect a 1 to 5 month wait for USCIS to issue an Employment Authorization Document (EAD). Applicant may not begin working until s/he has the EAD card in hand.\nThe types of employment allowed during the initial 12-month period of OPT include (these DO NOT apply to the STEM Extension ):\n- Paid employment. Students may work part time (at least 20 hours per week when on post-completion OPT) or full time in a job related to their field of study.\n- Unpaid employment. Students on the initial 12-month OPT may work as volunteers or unpaid interns, where this does not violate any labor laws. The applicant may not \"volunteer\" for a position that is normally paid. The work must be at least 20 hours per week. These students must be able to provide evidence from the employer that the student worked at least 20 hours per week during the period of employment.\n- Multiple employers. Students may work for more than one employer, but all employment must be related to the student’s degree program.\nOptional Practical Training\nSTEM OPT\nNO STEM OPT Employment Allowed at Temple University\nThe option to expedite your OPT application is now available. As of January 17, 2025, the fee is $1,685.\nPremium processing provides expedited processing on Form I-765 for an additional governmental fee. In exchange for the additional fee, USCIS guarantees that it will take some adjudicative action (approval, denial, request for evidence, notice of intent to deny) within 30 calendar days.\nIf the application requires the submission of additional evidence or a response to a notice of intent to deny, the 30 day premium processing time period will stop and reset. A new premium processing time period will begin when USCIS receives a response to the request for evidence or notice of intent to deny.\nHow do I request premium processing?\nYou may submit the form (Form I-907) online through your USCIS online account or by paper, along with the Form I-765. The fee for the Form I-907 is an entirely different fee from the I-765 fee. If submitting the petition by mail, you need to send in two separate payments – one for the I-765 and one for the I-907. If submitting the petition online, follow the payment instructions there.\nRemember – you must receive your endorsed OPT I-20, or STEM OPT I-20 from OIS before you submit Form I-765 and Form I-907 to USCIS.\nIf you are unable to attend a live OPT session, a pre-recorded video is available here"
+      ],
+      "confidence": {
+        "level": "MEDIUM",
+        "reasons": [
+          "Claim 3 (INSUFFICIENT): An F-1 student may work up to 20 hours per week while school is in session. — The evidence does not mention the maximum number of hours an F-1 student can work while school is in session; it only discusses post-completion OPT and mentions a minimum of 20 hours per week for maintaining status on OPT.",
+          "Evidence was reduced due to length; omitted context was not verified."
+        ],
+        "attempts": 1,
+        "retry_reasons": [],
+        "judge_label": "PARTIALLY_SUPPORTED",
+        "claims": [
+          {
+            "claim": "An F-1 student may work part-time on campus while school is in session.",
+            "answer_quote": "According to the provided text, an F-1 student may work part-time on campus while school is in session, with a minimum of 20 hours per week.",
+            "label": "SUPPORTED",
+            "evidence_quote": "Students are also allowed to be unemployed for up to 90 days during the approved post-completion OPT period.",
+            "reason": "The evidence does not explicitly state that F-1 students may work part-time on campus while school is in session; it only discusses post-completion OPT and mentions a minimum of 20 hours per week for maintaining status on OPT, which is after completion.",
+            "quote_issues": []
+          },
+          {
+            "claim": "The minimum number of hours an F-1 student must work per week to maintain status while on OPT is 20.",
+            "answer_quote": "According to the provided text, an F-1 student may work part-time on campus while school is in session, with a minimum of 20 hours per week.",
+            "label": "SUPPORTED",
+            "evidence_quote": "Although post-completion OPT is always issued on a full-time basis, a student is only required to work a minimum of 20 hours per/week to maintain status while on OPT.",
+            "reason": "The evidence explicitly states that a student is required to work a minimum of 20 hours per week to maintain status while on OPT.",
+            "quote_issues": []
+          },
+          {
+            "claim": "An F-1 student may work up to 20 hours per week while school is in session.",
+            "answer_quote": "According to the provided text, an F-1 student may work part-time on campus while school is in session, with a minimum of 20 hours per week.",
+            "label": "INSUFFICIENT",
+            "evidence_quote": "",
+            "reason": "The evidence does not mention the maximum number of hours an F-1 student can work while school is in session; it only discusses post-completion OPT and mentions a minimum of 20 hours per week for maintaining status on OPT.",
+            "quote_issues": []
+          }
+        ],
+        "evidence_reduced": true
+      },
+      "status": "EVALUATED"
+    }
+  ]
+}

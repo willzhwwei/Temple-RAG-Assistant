@@ -2,7 +2,7 @@ import requests
 
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL_NAME = "llama3.2:3b"
+MODEL_NAME = "qwen3.5:9b"
 
 
 def generate_answer(prompt):
@@ -12,9 +12,11 @@ def generate_answer(prompt):
             json={
                 "model": MODEL_NAME,
                 "prompt": prompt,
-                "stream": False
+                "stream": False,
+                "think": False,
+                "options": {"temperature": 0}
             },
-            timeout=120
+            timeout=180
         )
 
         response.raise_for_status()
