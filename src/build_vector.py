@@ -18,6 +18,7 @@ VECTOR_DB_PATH = str(PROJECT_ROOT / "vector_db")
 
 
 def _chunk_id(chunk):
+    # Give each source chunk a repeatable ID.
     value = f"{chunk['source']}:{chunk['chunk_id']}:{chunk['content']}"
     return f"chunk_{sha1(value.encode('utf-8')).hexdigest()}"
 

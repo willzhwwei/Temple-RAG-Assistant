@@ -194,8 +194,10 @@ def ask_rag(question, n_results=5, debug=False, *, student_id=None):
     if n_results < 1:
         raise ValueError("n_results must be at least 1.")
 
+    # Load the optional student profile.
     student_context = get_student_context(student_id)
 
+    # Retrieve relevant documents using the student information.
     documents, metadatas = retrieve_documents(
         question,
         student_context,
@@ -298,6 +300,7 @@ Input data:
 Answer:
 """
 
+    # Generate the answer from the retrieved evidence.
     answer = generate_answer(prompt)
 
     sources = []
@@ -310,11 +313,34 @@ Answer:
     return answer, sources, documents
 
 
+def ask_assistant(question, student_id=None, debug=False):
+    """Run RAG generation and evidence-based confidence evaluation."""
+    answer, sources, documents = ask_rag(
+        question,
+        debug=debug,
+        student_id=student_id,
+    )
+
+    # Check how well the evidence supports the answer.
+    confidence = evaluate_confidence(
+        question,
+        answer,
+        documents,
+        student_profile=get_student_context(student_id),
+    )
+
+    return {
+        "answer": answer,
+        "confidence": confidence,
+        "sources": sources,
+    }
+
+
 # ---------------------------------------------------------
 # 4. Interactive loop
 # ---------------------------------------------------------
 
-def interactive_rag(debug=False, student_id=None):
+def interactive_rag(debug=False, student_id=None, authenticated=False):
     """Run the existing interactive interface with an optional profile."""
 
     active_student_id = student_id
@@ -326,8 +352,9 @@ def interactive_rag(debug=False, student_id=None):
     print("\nTemple RAG Assistant is ready.")
     print(f"Student profile: {active_student_id or 'None'}")
     print("Commands:")
-    print("  /student S003  Select a test student")
-    print("  /student none  Use general campus Q&A")
+    if not authenticated:
+        print("  /student S003  Select a test student")
+        print("  /student none  Use general campus Q&A")
     print("  exit           Stop")
     print("=" * 60)
 
@@ -344,6 +371,9 @@ def interactive_rag(debug=False, student_id=None):
         parts = question.split()
 
         if parts[0].lower() == "/student":
+            if authenticated:
+                print("Exit and log in again to change student accounts.")
+                continue
             if len(parts) != 2:
                 print("Usage: /student S003 or /student none")
                 continue
@@ -367,25 +397,22 @@ def interactive_rag(debug=False, student_id=None):
             continue
 
         try:
-            answer, sources, documents = ask_rag(
+            result = ask_assistant(
                 question,
-                debug=debug,
                 student_id=active_student_id,
+                debug=debug,
             )
 
         except (ValueError, OSError) as error:
             print(f"Could not complete the request: {error}")
             continue
 
+        answer = result["answer"]
+        confidence = result["confidence"]
+        sources = result["sources"]
+
         print("\nAnswer:")
         print(answer)
-
-        confidence = evaluate_confidence(
-            question,
-            answer,
-            documents,
-            student_profile=get_student_context(active_student_id),
-        )
 
         print()
         print(format_confidence(confidence))

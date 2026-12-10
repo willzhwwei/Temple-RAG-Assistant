@@ -1,0 +1,183 @@
+Temple University Tuition Rates
+Academic Year: 2026-2027
+Source: https://bursar.temple.edu/sites/bursar/files/Tuition_Rates.pdf
+
+Program: Boyer College of Music and Dance
+Full-time per semester - PA Resident: $11,508
+Full-time per semester - Out-of-State: $20,220
+Full-time annual - PA Resident: $23,016
+Full-time annual - Out-of-State: $40,440
+Full-time overload per credit hour - PA Resident: $639
+Full-time overload per credit hour - Out-of-State: $1,123
+Part-time per credit hour - PA Resident: $959
+Part-time per credit hour - Out-of-State: $1,685
+
+Program: Theater, Film, Media Arts
+Full-time per semester - PA Resident: $11,064
+Full-time per semester - Out-of-State: $19,200
+Full-time annual - PA Resident: $22,128
+Full-time annual - Out-of-State: $38,400
+Full-time overload per credit hour - PA Resident: $615
+Full-time overload per credit hour - Out-of-State: $1,067
+Part-time per credit hour - PA Resident: $922
+Part-time per credit hour - Out-of-State: $1,600
+
+Program: College of Education and Human Development
+Full-time per semester - PA Resident: $10,188
+Full-time per semester - Out-of-State: $18,300
+Full-time annual - PA Resident: $20,376
+Full-time annual - Out-of-State: $36,600
+Full-time overload per credit hour - PA Resident: $566
+Full-time overload per credit hour - Out-of-State: $1,017
+Part-time per credit hour - PA Resident: $849
+Part-time per credit hour - Out-of-State: $1,525
+
+Program: College of Engineering
+Full-time per semester - PA Resident: $12,432
+Full-time per semester - Out-of-State: $20,520
+Full-time annual - PA Resident: $24,864
+Full-time annual - Out-of-State: $41,040
+Full-time overload per credit hour - PA Resident: $691
+Full-time overload per credit hour - Out-of-State: $1,140
+Part-time per credit hour - PA Resident: $1,036
+Part-time per credit hour - Out-of-State: $1,710
+
+Program: College of Liberal Arts
+Full-time per semester - PA Resident: $10,188
+Full-time per semester - Out-of-State: $18,300
+Full-time annual - PA Resident: $20,376
+Full-time annual - Out-of-State: $36,600
+Full-time overload per credit hour - PA Resident: $566
+Full-time overload per credit hour - Out-of-State: $1,017
+Part-time per credit hour - PA Resident: $849
+Part-time per credit hour - Out-of-State: $1,525
+
+Program: Public Health
+Full-time per semester - PA Resident: $12,108
+Full-time per semester - Out-of-State: $21,060
+Full-time annual - PA Resident: $24,216
+Full-time annual - Out-of-State: $42,120
+Full-time overload per credit hour - PA Resident: $673
+Full-time overload per credit hour - Out-of-State: $1,170
+Part-time per credit hour - PA Resident: $1,009
+Part-time per credit hour - Out-of-State: $1,755
+
+Program: Social Work
+Full-time per semester - PA Resident: $10,188
+Full-time per semester - Out-of-State: $18,300
+Full-time annual - PA Resident: $20,376
+Full-time annual - Out-of-State: $36,600
+Full-time overload per credit hour - PA Resident: $566
+Full-time overload per credit hour - Out-of-State: $1,017
+Part-time per credit hour - PA Resident: $849
+Part-time per credit hour - Out-of-State: $1,525
+
+Program: College of Science and Technology
+Full-time per semester - PA Resident: $12,312
+Full-time per semester - Out-of-State: $20,424
+Full-time annual - PA Resident: $24,624
+Full-time annual - Out-of-State: $40,848
+Full-time overload per credit hour - PA Resident: $684
+Full-time overload per credit hour - Out-of-State: $1,135
+Part-time per credit hour - PA Resident: $1,026
+Part-time per credit hour - Out-of-State: $1,702
+
+Program: Fox School of Business and Management
+Full-time per semester - PA Resident: $12,612
+Full-time per semester - Out-of-State: $22,884
+Full-time annual - PA Resident: $25,224
+Full-time annual - Out-of-State: $45,768
+Full-time overload per credit hour - PA Resident: $701
+Full-time overload per credit hour - Out-of-State: $1,271
+Part-time per credit hour - PA Resident: $1,051
+Part-time per credit hour - Out-of-State: $1,907
+
+Program: Klein College of Media and Communication
+Full-time per semester - PA Resident: $11,064
+Full-time per semester - Out-of-State: $19,200
+Full-time annual - PA Resident: $22,128
+Full-time annual - Out-of-State: $38,400
+Full-time overload per credit hour - PA Resident: $615
+Full-time overload per credit hour - Out-of-State: $1,067
+Part-time per credit hour - PA Resident: $922
+Part-time per credit hour - Out-of-State: $1,600
+
+Program: School of Pharmacy 5
+Full-time per semester - PA Resident: $12,312
+Full-time per semester - Out-of-State: $20,424
+Full-time annual - PA Resident: $24,624
+Full-time annual - Out-of-State: $40,848
+Full-time overload per credit hour - PA Resident: $684
+Full-time overload per credit hour - Out-of-State: $1,135
+Part-time per credit hour - PA Resident: $1,026
+Part-time per credit hour - Out-of-State: $1,702
+
+Program: School of Sport, Tourism and Hospitality Management
+Full-time per semester - PA Resident: $12,612
+Full-time per semester - Out-of-State: $21,672
+Full-time annual - PA Resident: $25,224
+Full-time annual - Out-of-State: $43,344
+Full-time overload per credit hour - PA Resident: $701
+Full-time overload per credit hour - Out-of-State: $1,204
+Part-time per credit hour - PA Resident: $1,051
+Part-time per credit hour - Out-of-State: $1,806
+
+Program: Fine Arts (BFA)
+Full-time per semester - PA Resident: $13,680
+Full-time per semester - Out-of-State: $22,860
+Full-time annual - PA Resident: $27,360
+Full-time annual - Out-of-State: $45,720
+Full-time overload per credit hour - PA Resident: $760
+Full-time overload per credit hour - Out-of-State: $1,270
+Part-time per credit hour - PA Resident: $1,140
+Part-time per credit hour - Out-of-State: $1,905
+
+Program: Architecture
+Full-time per semester - PA Resident: $12,468
+Full-time per semester - Out-of-State: $20,976
+Full-time annual - PA Resident: $24,936
+Full-time annual - Out-of-State: $41,952
+Full-time overload per credit hour - PA Resident: $693
+Full-time overload per credit hour - Out-of-State: $1,165
+Part-time per credit hour - PA Resident: $1,039
+Part-time per credit hour - Out-of-State: $1,748
+
+Program: All Other Programs
+Full-time per semester - PA Resident: $10,188
+Full-time per semester - Out-of-State: $18,300
+Full-time annual - PA Resident: $20,376
+Full-time annual - Out-of-State: $36,600
+Full-time overload per credit hour - PA Resident: $566
+Full-time overload per credit hour - Out-of-State: $1,017
+Part-time per credit hour - PA Resident: $849
+Part-time per credit hour - Out-of-State: $1,525
+
+Program: University College
+Full-time per semester - PA Resident: $10,188
+Full-time per semester - Out-of-State: $18,300
+Full-time annual - PA Resident: $20,376
+Full-time annual - Out-of-State: $36,600
+Full-time overload per credit hour - PA Resident: $566
+Full-time overload per credit hour - Out-of-State: $1,017
+Part-time per credit hour - PA Resident: $849
+Part-time per credit hour - Out-of-State: $1,525
+
+Program: University Studies
+Full-time per semester - PA Resident: $10,188
+Full-time per semester - Out-of-State: $18,300
+Full-time annual - PA Resident: $20,376
+Full-time annual - Out-of-State: $36,600
+Full-time overload per credit hour - PA Resident: $566
+Full-time overload per credit hour - Out-of-State: $1,017
+Part-time per credit hour - PA Resident: $849
+Part-time per credit hour - Out-of-State: $1,525
+
+Program: Non-Matriculated Students (Continuing Studies)
+Full-time per semester - PA Resident: $10,188
+Full-time per semester - Out-of-State: $18,300
+Full-time annual - PA Resident: $20,376
+Full-time annual - Out-of-State: $36,600
+Full-time overload per credit hour - PA Resident: $566
+Full-time overload per credit hour - Out-of-State: $1,017
+Part-time per credit hour - PA Resident: $849
+Part-time per credit hour - Out-of-State: $1,525

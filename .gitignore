@@ -15,12 +15,24 @@ venv/
 *.pem
 *.key
 
-# Local data
-student_data/
-vector_db/
-scraped_data/
+# Keep only the fictional demo accounts and their loader.
+student_data/*
+!student_data/student_store.py
+!student_data/students.json
 
-# Test outputs
+# The public corpus and prepared vector database are submission assets.
+# scraped_data/ and vector_db/ are intentionally included.
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Disposable test outputs (preserved evaluations under tests/ remain included)
 tests/results/
 
 # IDE

@@ -1,0 +1,50 @@
+Title: Temple University Visitor Parking Rates
+
+Source:
+https://campusoperations.temple.edu/parking-services/parking-rates/visitor-parking-rates
+
+Campus: Main Campus
+
+Parking Type: Daily Visitor Parking
+Price: $22 per entry
+Available Locations:
+- 15th Street Lot
+- Diamond Street Lot
+- Liacouras Garage
+- Cecil B. Moore Lot
+- Temple Towers
+- Norris Street Lot
+
+Parking Type: Half-Hour Parking
+Price: $3.00 per half hour
+Available Locations:
+- Cecil B. Moore Lot
+
+Parking Type: Hourly Parking
+Price: $6.00 per hour
+Available Locations:
+- Cecil B. Moore Lot
+- Montgomery Garage
+
+Parking Facility: Tuttleman Lot
+Hourly Rate: $7.00 per hour
+Parking Facility: Cecil B. Moore Lot
+All-Day Rate: $22
+Event Parking Rate: $27 per entry
+
+Parking Type: Weekend Parking Pass
+Price: $40
+Valid Period: Friday at 3:00 PM through Monday at 8:00 AM
+Location: Liacouras Garage
+Re-entry: Allowed during the valid period
+Purchase Method: TU Parking Account
+Purchase Timing: Wednesday before the weekend
+Eligibility: Temple student or employee
+
+Campus: Health Sciences Center
+
+Parking Type: Daily Visitor Parking
+Price: $22 per entry
+Available Locations:
+- Carlisle West Garage
+- Battersby Lot

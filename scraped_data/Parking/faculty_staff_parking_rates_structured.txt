@@ -1,0 +1,45 @@
+Title: Temple University Faculty and Staff Parking Rates
+
+Source:
+https://campusoperations.temple.edu/parking-services/parking-rates/faculty-staff-parking-rates
+
+Campus: Main Campus
+
+Parking Type: Monthly Parking
+Price: $127.50 per month
+Available Locations:
+- 15th Street Lot
+- Bell Garage
+- Diamond Street Lot
+- Liacouras Garage
+- Montgomery Garage
+- Temple Towers Lot
+- Tyler Lot
+
+Parking Type: Flex Parking
+Price: $13 per entry
+Available Locations:
+- 15th Street Lot
+- Liacouras Garage
+- Montgomery Garage
+- Norris Street Lot
+Valid Hours: Monday-Friday, 7:00 AM-10:45 PM
+Overnight Parking: Not permitted
+Payment Method: Temple ID or Mobile OWLcard
+Parking Account: Funds must be added before use
+Insufficient Funds: Regular hourly or daily rate may apply
+Renewal: Annually in July
+
+Campus: Health Sciences Center
+
+Parking Type: Monthly Parking
+Price: $132.50 per month
+Location: Carlisle West Garage
+
+Campus: Ambler Campus
+
+Parking Type: Monthly/Semester Parking
+Price: $135 per academic year
+Available Locations:
+- Lot #1
+- Lot #2

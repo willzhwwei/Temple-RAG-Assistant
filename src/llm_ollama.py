@@ -6,6 +6,7 @@ MODEL_NAME = "qwen3.5:9b"
 
 
 def generate_answer(prompt):
+    # Send the prompt to the local model and wait for its answer.
     try:
         response = requests.post(
             OLLAMA_URL,

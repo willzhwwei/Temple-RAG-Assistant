@@ -6,13 +6,18 @@ from student_data.student_store import authenticate_student
 
 
 def main():
+    # Accept a demo login or continue as a guest.
     while True:
         student_id = input(
-            "Enter your student ID (or 'exit' to quit): "
+            "Enter your student ID (or 'guest' for General Q&A, 'exit' to quit): "
         ).strip().upper()
 
         if student_id == "EXIT":
             return
+
+        if student_id == "GUEST":
+            student_id = None
+            break
 
         if not student_id:
             print("Please enter a student ID.")
@@ -35,10 +40,15 @@ def main():
 
         print(f"Login successful. Welcome, {student_id}!")
 
-        from src.rag import interactive_rag
+        break
 
-        interactive_rag(student_id=student_id)
-        return
+    try:
+        from src.app_runtime import check_runtime
+        check_runtime()
+        from src.rag import interactive_rag
+        interactive_rag(student_id=student_id, authenticated=True)
+    except Exception as error:
+        print(f"Could not start the assistant: {error}")
 
 
 if __name__ == "__main__":

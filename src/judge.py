@@ -134,6 +134,7 @@ def aggregate_labels(claims):
 
 
 def parse_result(response_json, answer, evidence):
+    # Validate the completed response before checking its claims.
     if not isinstance(response_json, dict):
         raise ValueError("Ollama response must be an object")
     if response_json.get("done") is not True or response_json.get("done_reason") != "stop":

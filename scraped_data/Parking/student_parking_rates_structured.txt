@@ -1,0 +1,97 @@
+Title: Temple University Student Parking Rates
+
+Source:
+https://campusoperations.temple.edu/parking-services/parking-rates/student-parking-rates
+
+Campus: Main Campus
+
+Parking Type: Overnight Parking
+Price: $426 per semester
+Available Locations:
+- Bell Garage
+- Liacouras Garage
+- Montgomery Garage
+- Temple Towers Lot
+- Tyler Lot
+
+Parking Type: 5-Day Commuter Parking
+Price: $266 per semester
+Available Locations:
+- Bell Garage
+- Diamond Street Lot
+- Liacouras Garage
+- Montgomery Garage
+- Temple Towers Lot
+
+Parking Type: 7-Day Commuter Parking
+Price: $306 per semester
+Available Locations:
+- Liacouras Garage
+
+Parking Type: Flex Parking
+Price: $13 per entry
+Available Locations:
+- 15th Street Lot
+- Liacouras Garage
+- Montgomery Garage
+- Norris Street Lot
+Valid Hours: Monday-Friday, 7:00 AM-10:45 PM
+Overnight Parking: Not permitted
+Payment Method: Temple ID or Mobile OWLcard
+Parking Account: Funds must be added before use
+Insufficient Funds: Regular hourly or daily rate may apply
+Renewal: July and January
+
+Campus: Health Sciences Center
+
+Parking Type: Carlisle West Garage Parking
+Price: $426 per semester
+
+Parking Type: Battersby Lot Parking
+Price: $266 per semester
+
+Parking Type: Rotation Students
+Price: $110 per month
+Purchase Location: Carlisle West Garage office
+Prorated Parking: HSC and Main Campus semester parking may be prorated after the semester begins
+Refund Policy: Refunds are based on the date the parking handtag is returned
+
+Campus: Ambler Campus
+
+Parking Type: Semester Parking
+Price: $100 per academic year
+Alternative Price: $70 per semester
+Location: Lot #3
+Parking Services Phone: 215-204-5301
+
+Campus: Temple University Center City (TUCC)
+
+Eligibility: Discount parking rates are available to TUCC students
+
+Parking Validation Hours:
+Monday-Thursday: 3:00 PM-10:15 PM
+Friday: 3:00 PM-9:00 PM
+Saturday: 9:00 AM-5:00 PM
+
+Parking Facility: Parkway Parking - 1500 Market Street
+Location: Centre Square Building
+Entrance: 16th Street near Ranstead Street
+Phone: 215-399-2799
+Weekday Evening Rate: $6 after 3:00 PM
+Exit Requirement: Must exit by midnight
+Weekend Rate: $6 for up to 12 hours
+Exit Requirement: Must exit by midnight
+
+Parking Facility: Parkway Parking - 1700 Market Street
+Phone: 215-231-3155
+Weekday Evening Rate: $5 after 3:00 PM
+Exit Requirement: Must exit by midnight
+Weekend Rate: $5 for up to 12 hours
+Exit Requirement: Must exit by midnight
+
+Parking Facility: LAZ Parking - Love Park Garage
+Address: 1501 John F. Kennedy Boulevard
+Weekday Evening Rate: $6 after 4:00 PM
+Exit Requirement: Must exit by midnight
+Weekend Rate: $6 for up to 12 hours
+Exit Requirement: Must exit by midnight

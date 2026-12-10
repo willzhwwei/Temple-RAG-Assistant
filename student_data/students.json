@@ -1,0 +1,105 @@
+{
+  "S001": {
+    "name": "Alex Chen",
+    "campus": "Main Campus",
+    "student_level": "Undergraduate",
+    "visa_status": "F-1",
+    "parking_plan": "5-Day Commuter",
+    "insurance_plan": null,
+    "insurance_coverage": null,
+    "password_hash": "pbkdf2_sha256$600000$7407308c2d7618778305003debef12ac$f02ec8c6abd8112a0473588091c35f1b219e00533d3b204925cfaadcc930cb8c"
+  },
+  "S002": {
+    "name": "Jamie Lin",
+    "campus": "Ambler Campus",
+    "student_level": "Undergraduate",
+    "visa_status": null,
+    "parking_plan": "Student Parking",
+    "parking_billing_period": "Semester",
+    "insurance_plan": null,
+    "insurance_coverage": null,
+    "password_hash": "pbkdf2_sha256$600000$7a1175eddeb2aa2deca5ead9cd271cd3$e20316937c5a7280b251b46d1864ee3c79d5a153ff30fcf6d211375ed9bfe412"
+  },
+  "S003": {
+    "name": "Taylor Wang",
+    "campus": "Main Campus",
+    "student_level": "Graduate",
+    "visa_status": "F-1",
+    "parking_plan": null,
+    "insurance_plan": "Personal Choice Deductible Plan",
+    "insurance_coverage": "Student Only",
+    "password_hash": "pbkdf2_sha256$600000$b4e5f3ca79ab20a00b4bcf3aa309eae3$734708aab6cc15510734b3ff15aca5e815808571681b9753fbdd8439f4d0dee9"
+  },
+  "S004": {
+    "name": "Morgan Lee",
+    "campus": "Main Campus",
+    "student_level": "Graduate",
+    "visa_status": null,
+    "parking_plan": null,
+    "insurance_plan": "Personal Choice High Option Plan",
+    "insurance_coverage": "Student and Spouse",
+    "password_hash": "pbkdf2_sha256$600000$9c989d0643b8b6e49cb902fc39643748$80d488a90c0569fec1b283765795e8c0fea63bab41df8d7550157305786f3d30"
+  },
+  "S005": {
+    "name": "Casey Huang",
+    "campus": "Main Campus",
+    "student_level": "Undergraduate",
+    "visa_status": "F-1",
+    "parking_plan": null,
+    "insurance_plan": null,
+    "insurance_coverage": null,
+    "password_hash": "pbkdf2_sha256$600000$c9a96024051089a4676555af199c1458$a24c053d2169bbf4b2a13bc90d426393681eee4b2c264983b250f7c41fa64e0b"
+  },
+  "S006": {
+    "name": "Jordan Brooks",
+    "campus": "Main Campus",
+    "student_level": "Undergraduate",
+    "visa_status": null,
+    "parking_plan": "7-Day Commuter",
+    "insurance_plan": null,
+    "insurance_coverage": null,
+    "parking_billing_period": "Semester",
+    "password_hash": "pbkdf2_sha256$600000$95b92f26e903b3554216fbb843f4c546$9e6afda7bc3ef4a2c2e318cf193b0a40c897b925b3e032785fa5462d669a33d9"
+  },
+  "S007": {
+    "name": "Sam Rivera",
+    "campus": "Health Sciences Center",
+    "student_level": "Graduate",
+    "visa_status": null,
+    "parking_plan": "Rotation",
+    "insurance_plan": "Personal Choice Deductible Plan",
+    "insurance_coverage": "Student and Child",
+    "password_hash": "pbkdf2_sha256$600000$89513429a46b4de92c90cbce38f6c6d9$8c0b538079a68b7c66b752c1a958612adf8d204a58f4804b2338e598d693adba"
+  },
+  "S008": {
+    "name": "Avery Patel",
+    "campus": "Temple University Center City",
+    "student_level": "Graduate",
+    "visa_status": "J-1",
+    "parking_plan": null,
+    "insurance_plan": "Personal Choice High Option Plan",
+    "insurance_coverage": "Family/Student, Spouse & Children Coverage",
+    "password_hash": "pbkdf2_sha256$600000$8dffc76a133b801e6d98a7e6ea505fcd$2d3b11ddc2b413ef596789deda83642e3d794b78675ff9feb132f13399c3e51b"
+  },
+  "S009": {
+    "name": "Riley Davis",
+    "campus": "Ambler Campus",
+    "student_level": "Undergraduate",
+    "visa_status": null,
+    "parking_plan": "Student Parking",
+    "insurance_plan": null,
+    "insurance_coverage": null,
+    "parking_billing_period": "Academic Year",
+    "password_hash": "pbkdf2_sha256$600000$7fe29465aa33ffcaa6a4e079ae525e70$990a118dcb2be57301bd8cee41956b16aeb5f5dbd2e95eade98f741919e4296c"
+  },
+  "S010": {
+    "name": "Quinn Kim",
+    "campus": "Main Campus",
+    "student_level": "Graduate",
+    "visa_status": "F-1",
+    "parking_plan": "Overnight",
+    "insurance_plan": "Personal Choice Deductible Plan",
+    "insurance_coverage": "Student & Children/Student, Spouse & Child Coverage",
+    "password_hash": "pbkdf2_sha256$600000$859f7e10af0463ca9822da1dd0e7e529$2acdf0574f2ad4ac484619754054875263e1539c08ba26d468f3c62e34b6ecb2"
+  }
+}

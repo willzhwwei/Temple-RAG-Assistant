@@ -283,26 +283,26 @@ def create_structured_tuition_data(
 
     structured.append("")
 
-    # 找 $12,312、$ 12,312、$684 等金額
+    # Find dollar amounts in each table row.
     money_pattern = r"\$\s*[\d,]+"
 
     for line in table_lines:
 
-        # 只處理真正有 tuition 金額的 row
+        # Read tuition amounts from this row.
         amounts = re.findall(
             money_pattern,
             line
         )
 
-        # 清理金額，例如 "$ 12,312" -> "$12,312"
+        # Remove spaces between the dollar sign and amount.
         amounts = [
             amount.replace("$ ", "$")
             for amount in amounts
         ]
 
         # --------------------------------------------------
-        # 標準 Tuition row：
-        # 一個 Program + 8 個金額
+        # A standard tuition row has one program
+        # and eight amounts.
         # --------------------------------------------------
         if len(amounts) == 8:
 
@@ -323,7 +323,7 @@ def create_structured_tuition_data(
                 .strip()
             )
 
-            # 清除多餘空白
+            # Remove extra spaces from the program name.
             program = " ".join(
                 program.split()
             )

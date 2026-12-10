@@ -116,6 +116,7 @@ def evaluate_confidence(question: str, answer: str, documents: List[str], *,
     except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
         return _unavailable(f"Evidence evaluation could not complete ({type(exc).__name__}): {exc}")
 
+    # Turn the evidence assessment into a displayed confidence level.
     level_map = {
         "SUPPORTED": "HIGH",
         "PARTIALLY_SUPPORTED": "MEDIUM",

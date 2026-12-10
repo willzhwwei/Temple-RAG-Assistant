@@ -794,6 +794,7 @@ def chunk_documents(
         for chunk_index, content in enumerate(
             raw_chunks
         ):
+            # Attach supported student details to help filter search results.
             personalized_metadata = extract_metadata(
                 content,
                 document,
